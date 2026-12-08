@@ -1,0 +1,355 @@
+00:00.031  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.406  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\WARDROBES\Wardrobe_03.blend"
+[export] animated: True moving parts: 18
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 64.1 s {'size': 2048, 'surface_m2': 23.21}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:32:04 | INFO: Starting glTF 2.0 export
+22:32:04 | INFO: Extracting primitive: Box_01
+22:32:04 | INFO: Primitives created: 1
+22:32:04 | INFO: Extracting primitive: Box_02
+22:32:04 | INFO: Primitives created: 1
+22:32:04 | INFO: Extracting primitive: Box_03
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Box_04
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Box_05
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Box_06
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Box_07
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Box_08
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Carcass_Back
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Carcass_Bottom
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Carcass_Side_L
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Carcass_Side_R
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Carcass_Top_Panel
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_1
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_2
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_3
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Panel_Insert
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Panel_Rail_B
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Panel_Rail_T
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Panel_Stile_L
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Panel_Stile_L_Edge_Pull
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_L_Panel_Stile_R
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_1
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_2
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_3
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Panel_Insert
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Panel_Rail_B
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Panel_Rail_T
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Panel_Stile_L
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Panel_Stile_L_Edge_Pull
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Door_R_Panel_Stile_R
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_01_Garment
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_01_Hanger
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_01_Hook
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_02_Garment
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_02_Hanger
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_02_Hook
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_03_Garment
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_03_Hanger
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_03_Hook
+22:32:05 | INFO: Primitives created: 1
+22:32:05 | INFO: Extracting primitive: Garment_04_Garment
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_04_Hanger
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_04_Hook
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_05_Garment
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_05_Hanger
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_05_Hook
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_06_Garment
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_06_Hanger
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Garment_06_Hook
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Hanging_Rod
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Hanging_Rod_Bracket_1
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Hanging_Rod_Bracket_2
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: LED_Strip
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Plinth_Recessed
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Shoe_Pair_1
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Shoe_Pair_2
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Shoe_Pair_3
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Shoe_Pair_4
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Shoe_Shelf
+22:32:06 | INFO: Primitives created: 1
+22:32:06 | INFO: Extracting primitive: Top_Shelf
+22:32:06 | INFO: Primitives created: 1
+22:32:07 | INFO: Finished glTF 2.0 export in 2.376420497894287 s
+
+[export] model.glb 3251176 bytes 110520 tris
+22:32:07 | INFO: Starting glTF 2.0 export
+22:32:07 | INFO: Extracting primitive: Box_01
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Box_02
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Box_03
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Box_04
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Box_05
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Box_06
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Box_07
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Box_08
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Carcass_Back
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Carcass_Bottom
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Carcass_Side_L
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Carcass_Side_R
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Carcass_Top_Panel
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_1
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_2
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_3
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Panel_Insert
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Panel_Rail_B
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Panel_Rail_T
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Panel_Stile_L
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Panel_Stile_L_Edge_Pull
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_L_Panel_Stile_R
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_1
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_2
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_3
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Panel_Insert
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Panel_Rail_B
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Panel_Rail_T
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Panel_Stile_L
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Panel_Stile_L_Edge_Pull
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Door_R_Panel_Stile_R
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Garment_01_Garment
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Garment_01_Hanger
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Garment_01_Hook
+22:32:07 | INFO: Primitives created: 1
+22:32:07 | INFO: Extracting primitive: Garment_02_Garment
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_02_Hanger
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_02_Hook
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_03_Garment
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_03_Hanger
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_03_Hook
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_04_Garment
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_04_Hanger
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_04_Hook
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_05_Garment
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_05_Hanger
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_05_Hook
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_06_Garment
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_06_Hanger
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Garment_06_Hook
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Hanging_Rod
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Hanging_Rod_Bracket_1
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Hanging_Rod_Bracket_2
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: LED_Strip
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Plinth_Recessed
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Shoe_Pair_1
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Shoe_Pair_2
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Shoe_Pair_3
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Shoe_Pair_4
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Shoe_Shelf
+22:32:08 | INFO: Primitives created: 1
+22:32:08 | INFO: Extracting primitive: Top_Shelf
+22:32:08 | INFO: Primitives created: 1
+22:32:09 | INFO: Finished glTF 2.0 export in 2.1484603881835938 s
+
+[export] model_lite.glb 1614404 bytes 40536 tris
+22:32:09 | INFO: Data are loaded, start creating Blender stuff
+22:32:09 | INFO: Blender create Mesh node Box_01
+22:32:09 | INFO: Blender create Mesh node Box_02
+22:32:09 | INFO: Blender create Mesh node Box_03
+22:32:09 | INFO: Blender create Mesh node Box_04
+22:32:09 | INFO: Blender create Mesh node Box_05
+22:32:09 | INFO: Blender create Mesh node Box_06
+22:32:09 | INFO: Blender create Mesh node Box_07
+22:32:09 | INFO: Blender create Mesh node Box_08
+22:32:09 | INFO: Blender create Mesh node Carcass_Back
+22:32:09 | INFO: Blender create Mesh node Carcass_Bottom
+22:32:09 | INFO: Blender create Mesh node Carcass_Side_L
+22:32:09 | INFO: Blender create Mesh node Carcass_Side_R
+22:32:09 | INFO: Blender create Mesh node Carcass_Top_Panel
+22:32:09 | INFO: Blender create Mesh node Door_L_Hinge_Knuckle_1
+22:32:09 | INFO: Blender create Mesh node Door_L_Hinge_Knuckle_2
+22:32:09 | INFO: Blender create Mesh node Door_L_Hinge_Knuckle_3
+22:32:09 | INFO: Blender create Mesh node Door_L_Panel_Insert
+22:32:09 | INFO: Blender create Mesh node Door_L_Panel_Rail_B
+22:32:09 | INFO: Blender create Mesh node Door_L_Panel_Rail_T
+22:32:09 | INFO: Blender create Mesh node Door_L_Panel_Stile_L
+22:32:09 | INFO: Blender create Mesh node Door_L_Panel_Stile_L_Edge_Pull
+22:32:09 | INFO: Blender create Mesh node Door_L_Panel_Stile_R
+22:32:09 | INFO: Blender create Mesh node Door_R_Hinge_Knuckle_1
+22:32:09 | INFO: Blender create Mesh node Door_R_Hinge_Knuckle_2
+22:32:09 | INFO: Blender create Mesh node Door_R_Hinge_Knuckle_3
+22:32:09 | INFO: Blender create Mesh node Door_R_Panel_Insert
+22:32:09 | INFO: Blender create Mesh node Door_R_Panel_Rail_B
+22:32:09 | INFO: Blender create Mesh node Door_R_Panel_Rail_T
+22:32:09 | INFO: Blender create Mesh node Door_R_Panel_Stile_L
+22:32:09 | INFO: Blender create Mesh node Door_R_Panel_Stile_L_Edge_Pull
+22:32:09 | INFO: Blender create Mesh node Door_R_Panel_Stile_R
+22:32:09 | INFO: Blender create Mesh node Garment_01_Garment
+22:32:09 | INFO: Blender create Mesh node Garment_01_Hanger
+22:32:09 | INFO: Blender create Mesh node Garment_01_Hook
+22:32:09 | INFO: Blender create Mesh node Garment_02_Garment
+22:32:09 | INFO: Blender create Mesh node Garment_02_Hanger
+22:32:09 | INFO: Blender create Mesh node Garment_02_Hook
+22:32:09 | INFO: Blender create Mesh node Garment_03_Garment
+22:32:09 | INFO: Blender create Mesh node Garment_03_Hanger
+22:32:09 | INFO: Blender create Mesh node Garment_03_Hook
+22:32:09 | INFO: Blender create Mesh node Garment_04_Garment
+22:32:09 | INFO: Blender create Mesh node Garment_04_Hanger
+22:32:09 | INFO: Blender create Mesh node Garment_04_Hook
+22:32:09 | INFO: Blender create Mesh node Garment_05_Garment
+22:32:09 | INFO: Blender create Mesh node Garment_05_Hanger
+22:32:09 | INFO: Blender create Mesh node Garment_05_Hook
+22:32:09 | INFO: Blender create Mesh node Garment_06_Garment
+22:32:09 | INFO: Blender create Mesh node Garment_06_Hanger
+22:32:09 | INFO: Blender create Mesh node Garment_06_Hook
+22:32:09 | INFO: Blender create Mesh node Hanging_Rod
+22:32:09 | INFO: Blender create Mesh node Hanging_Rod_Bracket_1
+22:32:09 | INFO: Blender create Mesh node Hanging_Rod_Bracket_2
+22:32:09 | INFO: Blender create Mesh node LED_Strip
+22:32:09 | INFO: Blender create Mesh node Plinth_Recessed
+22:32:09 | INFO: Blender create Mesh node Shoe_Pair_1
+22:32:09 | INFO: Blender create Mesh node Shoe_Pair_2
+22:32:09 | INFO: Blender create Mesh node Shoe_Pair_3
+22:32:09 | INFO: Blender create Mesh node Shoe_Pair_4
+22:32:09 | INFO: Blender create Mesh node Shoe_Shelf
+22:32:09 | INFO: Blender create Mesh node Top_Shelf
+22:32:09 | INFO: glTF import finished in 0.35s
+[export] DONE Wardrobe_03 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

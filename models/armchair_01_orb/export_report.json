@@ -1,0 +1,91 @@
+{
+  "code": "Armchair_01",
+  "id": "armchair_01_orb",
+  "category": "ARMCHAIRS",
+  "blender": "5.3.0",
+  "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\ARMCHAIRS\\Armchair_01.blend",
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "objects": 12,
+  "frames": [
+    1,
+    150
+  ],
+  "fps": 30,
+  "animation_check": {
+    "keyed_objects": [],
+    "moving_parts": [],
+    "frames": [
+      1,
+      150
+    ]
+  },
+  "has_animation": false,
+  "curves_converted": 2,
+  "mesh_objects": 11,
+  "bake": {
+    "materials": [
+      "Boucle_Milk",
+      "Boucle_Warm_Beige",
+      "Leather_Cognac",
+      "Steel_Black_Matte",
+      "Brass_Brushed"
+    ],
+    "procedural_materials": [
+      "Boucle_Milk",
+      "Boucle_Warm_Beige",
+      "Leather_Cognac"
+    ],
+    "alpha_materials": [],
+    "bake_objects": 8,
+    "atlas": {
+      "size": 2048,
+      "surface_m2": 5.15
+    },
+    "bake_device": "CPU",
+    "bake_color_sec": 27.1,
+    "bake_device_used": "CPU"
+  },
+  "model": {
+    "bytes": 2265332,
+    "meshes": 11,
+    "nodes": 12,
+    "materials": 5,
+    "textures": 3,
+    "images": [
+      {
+        "mimeType": "image/jpeg",
+        "name": "armchair_01_orb_basecolor"
+      }
+    ],
+    "triangles": 64236,
+    "animations": [],
+    "extensionsUsed": [
+      "KHR_materials_clearcoat",
+      "KHR_materials_specular",
+      "KHR_materials_sheen",
+      "KHR_materials_anisotropy"
+    ],
+    "extensionsRequired": []
+  },
+  "reimport": {
+    "mesh_objects": 11,
+    "materials": 5,
+    "materials_with_texture": 3,
+    "images": 1,
+    "actions": 0,
+    "dims_m": [
+      0.884,
+      0.886,
+      0.739
+    ],
+    "min_z": 0.0
+  },
+  "seconds": 32.7,
+  "log": [
+    "animated: False moving parts: 0",
+    "bake done in 29.6 s {'size': 2048, 'surface_m2': 5.15}",
+    "model.glb 2265332 bytes 64236 tris"
+  ]
+}

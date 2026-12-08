@@ -1,0 +1,99 @@
+{
+ "code": "Armchair_04",
+ "id": "armchair_04_frame",
+ "category": "ARMCHAIRS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\ARMCHAIRS\\Armchair_04.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 43,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 4,
+ "mesh_objects": 42,
+ "bake": {
+  "materials": [
+   "Oak_Natural_Y",
+   "Linen_Milk",
+   "Linen_Warm_Grey",
+   "Oak_Natural_X",
+   "Oak_Natural_Z",
+   "Leather_Cognac",
+   "Felt_Pad",
+   "Walnut_Dark_Z",
+   "Brass_Brushed"
+  ],
+  "procedural_materials": [
+   "Leather_Cognac",
+   "Linen_Milk",
+   "Linen_Warm_Grey",
+   "Oak_Natural_X",
+   "Oak_Natural_Y",
+   "Oak_Natural_Z",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 30,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 3.72
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 46.5,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 2285556,
+  "meshes": 42,
+  "nodes": 43,
+  "materials": 9,
+  "textures": 7,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "armchair_04_frame_basecolor"
+   }
+  ],
+  "triangles": 75888,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 42,
+  "materials": 9,
+  "materials_with_texture": 7,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   0.75,
+   0.829,
+   0.949
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 51.2,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 48.8 s {'size': 2048, 'surface_m2': 3.72}",
+  "model.glb 2285556 bytes 75888 tris"
+ ]
+}

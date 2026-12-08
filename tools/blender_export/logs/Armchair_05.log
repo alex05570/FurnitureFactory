@@ -1,0 +1,55 @@
+00:00.063  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.500  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\ARMCHAIRS\Armchair_05.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 33.5 s {'size': 2048, 'surface_m2': 2.28}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:17:52 | INFO: Starting glTF 2.0 export
+22:17:52 | INFO: Extracting primitive: Back_Cushion
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Back_Sling
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Floor_Glide_1L
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Floor_Glide_1R
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Floor_Glide_2L
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Floor_Glide_2R
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Seat_Cushion
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Seat_Cushion_Welt_Bottom
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Seat_Cushion_Welt_Top
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Seat_Sling
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Extracting primitive: Tubular_Frame
+22:17:53 | INFO: Primitives created: 1
+22:17:53 | INFO: Finished glTF 2.0 export in 0.9826769828796387 s
+
+[export] model.glb 2269684 bytes 78448 tris
+22:17:54 | INFO: Data are loaded, start creating Blender stuff
+22:17:54 | INFO: Blender create Mesh node Back_Cushion
+22:17:54 | INFO: Blender create Mesh node Back_Sling
+22:17:54 | INFO: Blender create Mesh node Floor_Glide_1L
+22:17:54 | INFO: Blender create Mesh node Floor_Glide_1R
+22:17:54 | INFO: Blender create Mesh node Floor_Glide_2L
+22:17:54 | INFO: Blender create Mesh node Floor_Glide_2R
+22:17:54 | INFO: Blender create Mesh node Seat_Cushion
+22:17:54 | INFO: Blender create Mesh node Seat_Cushion_Welt_Bottom
+22:17:54 | INFO: Blender create Mesh node Seat_Cushion_Welt_Top
+22:17:54 | INFO: Blender create Mesh node Seat_Sling
+22:17:54 | INFO: Blender create Mesh node Tubular_Frame
+22:17:54 | INFO: glTF import finished in 0.23s
+[export] DONE Armchair_05 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

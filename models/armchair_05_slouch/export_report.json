@@ -1,0 +1,91 @@
+{
+ "code": "Armchair_05",
+ "id": "armchair_05_slouch",
+ "category": "ARMCHAIRS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\ARMCHAIRS\\Armchair_05.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 12,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 3,
+ "mesh_objects": 11,
+ "bake": {
+  "materials": [
+   "Boucle_Warm_Beige",
+   "Leather_Espresso",
+   "Rubber_Black",
+   "Boucle_Milk",
+   "Steel_Graphite"
+  ],
+  "procedural_materials": [
+   "Boucle_Milk",
+   "Boucle_Warm_Beige",
+   "Leather_Espresso"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 6,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 2.28
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 31.9,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 2269684,
+  "meshes": 11,
+  "nodes": 12,
+  "materials": 5,
+  "textures": 3,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "armchair_05_slouch_basecolor"
+   }
+  ],
+  "triangles": 78448,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 11,
+  "materials": 5,
+  "materials_with_texture": 3,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   0.706,
+   0.731,
+   0.932
+  ],
+  "min_z": -0.0005
+ },
+ "seconds": 36.4,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 33.5 s {'size': 2048, 'surface_m2': 2.28}",
+  "model.glb 2269684 bytes 78448 tris"
+ ]
+}

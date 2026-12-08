@@ -1,0 +1,123 @@
+{
+ "code": "Wardrobe_01",
+ "id": "wardrobe_01_duo",
+ "category": "WARDROBES",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\WARDROBES\\Wardrobe_01.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 53,
+ "frames": [
+  1,
+  180
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Door_L_Hinge",
+   "CTRL_Door_R_Hinge"
+  ],
+  "moving_parts": [
+   "Door_L_Hinge_Knuckle_1",
+   "Door_L_Hinge_Knuckle_2",
+   "Door_L_Hinge_Knuckle_3",
+   "Door_L_Panel",
+   "Door_L_Panel_Handle",
+   "Door_R_Hinge_Knuckle_1",
+   "Door_R_Hinge_Knuckle_2",
+   "Door_R_Hinge_Knuckle_3",
+   "Door_R_Panel",
+   "Door_R_Panel_Handle"
+  ],
+  "frames": [
+   1,
+   180
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 10,
+ "mesh_objects": 50,
+ "bake": {
+  "materials": [
+   "Oak_Natural_Z",
+   "Oak_Natural_X",
+   "Brass_Brushed",
+   "Steel_Graphite",
+   "Textile_Sage",
+   "Textile_Ivory",
+   "Textile_Terracotta",
+   "Textile_Charcoal",
+   "Linen_Milk",
+   "Hanger_Beech",
+   "Steel_Satin",
+   "Lacquer_Milk"
+  ],
+  "procedural_materials": [
+   "Hanger_Beech",
+   "Linen_Milk",
+   "Oak_Natural_X",
+   "Oak_Natural_Z",
+   "Textile_Charcoal",
+   "Textile_Ivory",
+   "Textile_Sage",
+   "Textile_Terracotta"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 34,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 29.98
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 56.2,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 3040008,
+  "meshes": 50,
+  "nodes": 53,
+  "materials": 12,
+  "textures": 8,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "wardrobe_01_duo_basecolor"
+   }
+  ],
+  "triangles": 97968,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 2
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 50,
+  "materials": 12,
+  "materials_with_texture": 8,
+  "images": 1,
+  "actions": 1,
+  "dims_m": [
+   1.02,
+   0.633,
+   2.13
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 61.4,
+ "log": [
+  "animated: True moving parts: 10",
+  "bake done in 58.5 s {'size': 2048, 'surface_m2': 29.98}",
+  "model.glb 3040008 bytes 97968 tris"
+ ]
+}

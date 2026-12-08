@@ -1,0 +1,95 @@
+{
+ "code": "Chair_01",
+ "id": "chair_01_arc",
+ "category": "CHAIRS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\CHAIRS\\Chair_01.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 23,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 7,
+ "mesh_objects": 22,
+ "bake": {
+  "materials": [
+   "Oak_Natural_X",
+   "Oak_Natural_Z",
+   "Felt_Pad",
+   "Linen_Milk",
+   "Linen_Warm_Grey",
+   "Oak_Natural_Y",
+   "Paper_Cord"
+  ],
+  "procedural_materials": [
+   "Linen_Milk",
+   "Linen_Warm_Grey",
+   "Oak_Natural_X",
+   "Oak_Natural_Y",
+   "Oak_Natural_Z",
+   "Paper_Cord"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 18,
+  "atlas": {
+   "size": 1024,
+   "surface_m2": 1.28
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 8.4,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 940132,
+  "meshes": 22,
+  "nodes": 23,
+  "materials": 7,
+  "textures": 6,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "chair_01_arc_basecolor"
+   }
+  ],
+  "triangles": 31104,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 22,
+  "materials": 7,
+  "materials_with_texture": 6,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   0.44,
+   0.531,
+   0.769
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 11.5,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 10.0 s {'size': 1024, 'surface_m2': 1.28}",
+  "model.glb 940132 bytes 31104 tris"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "code": "Chair_02",
+ "id": "chair_02_cantilever",
+ "category": "CHAIRS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\CHAIRS\\Chair_02.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 12,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 3,
+ "mesh_objects": 11,
+ "bake": {
+  "materials": [
+   "Leather_Cognac",
+   "Boucle_Milk",
+   "Steel_Black_Matte",
+   "Rubber_Black",
+   "Oak_Natural_X"
+  ],
+  "procedural_materials": [
+   "Boucle_Milk",
+   "Leather_Cognac",
+   "Oak_Natural_X"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 6,
+  "atlas": {
+   "size": 1024,
+   "surface_m2": 1.19
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 6.0,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 1597560,
+  "meshes": 11,
+  "nodes": 12,
+  "materials": 5,
+  "textures": 3,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "chair_02_cantilever_basecolor"
+   }
+  ],
+  "triangles": 60904,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 11,
+  "materials": 5,
+  "materials_with_texture": 3,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   0.47,
+   0.58,
+   0.816
+  ],
+  "min_z": -0.0005
+ },
+ "seconds": 18.9,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 17.6 s {'size': 1024, 'surface_m2': 1.19}",
+  "model.glb 1597560 bytes 60904 tris"
+ ]
+}

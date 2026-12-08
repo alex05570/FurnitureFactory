@@ -1,0 +1,163 @@
+{
+ "code": "Sofa_05",
+ "id": "sofa_05_nube",
+ "category": "SOFAS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\SOFAS\\Sofa_05.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 41,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Hidden_Block_Lift",
+   "CTRL_Scissor_L_B",
+   "CTRL_Scissor_R_B",
+   "CTRL_Scissor_L_A",
+   "CTRL_Scissor_R_A",
+   "CTRL_Seat_Puma"
+  ],
+  "moving_parts": [
+   "Brand_Tag",
+   "Hidden_Board",
+   "Hidden_Mattress",
+   "Scissor_L_Bar_A",
+   "Scissor_L_Bar_B",
+   "Scissor_R_Bar_A",
+   "Scissor_R_Bar_B",
+   "Seat_Cushion_1",
+   "Seat_Cushion_1_Welt_Bottom",
+   "Seat_Cushion_1_Welt_Top",
+   "Seat_Cushion_2",
+   "Seat_Cushion_2_Welt_Bottom",
+   "Seat_Cushion_2_Welt_Top",
+   "Seat_Deck",
+   "Seat_Foot_L",
+   "Seat_Foot_R",
+   "Seat_Front_Skirt"
+  ],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 6,
+ "mesh_objects": 34,
+ "bake": {
+  "materials": [
+   "Boucle_Cream",
+   "Boucle_Warm_Beige",
+   "Steel_Black_Matte",
+   "Oak_Natural_X",
+   "Steel_Satin",
+   "Leather_Cognac"
+  ],
+  "procedural_materials": [
+   "Boucle_Cream",
+   "Boucle_Warm_Beige",
+   "Leather_Cognac",
+   "Oak_Natural_X"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 20,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 25.94
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 32.4,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 7184836,
+  "meshes": 34,
+  "nodes": 41,
+  "materials": 6,
+  "textures": 4,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "sofa_05_nube_basecolor"
+   }
+  ],
+  "triangles": 273524,
+  "animations": [
+   {
+    "name": "Раскладывание",
+    "duration_sec": 5,
+    "channels": 6
+   },
+   {
+    "name": "Складывание",
+    "duration_sec": 5.0,
+    "channels": 6
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "model_lite": {
+  "bytes": 2588412,
+  "meshes": 34,
+  "nodes": 41,
+  "materials": 6,
+  "textures": 4,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "sofa_05_nube_basecolor"
+   }
+  ],
+  "triangles": 74084,
+  "animations": [
+   {
+    "name": "Раскладывание",
+    "duration_sec": 5,
+    "channels": 6
+   },
+   {
+    "name": "Складывание",
+    "duration_sec": 5.0,
+    "channels": 6
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 34,
+  "materials": 6,
+  "materials_with_texture": 4,
+  "images": 1,
+  "actions": 2,
+  "dims_m": [
+   2.3,
+   1.104,
+   0.943
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 37.6,
+ "log": [
+  "animated: True moving parts: 17",
+  "bake done in 34.2 s {'size': 2048, 'surface_m2': 25.94}",
+  "model.glb 7184836 bytes 273524 tris",
+  "model_lite.glb 2588412 bytes 74084 tris"
+ ]
+}

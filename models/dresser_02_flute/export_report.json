@@ -1,0 +1,142 @@
+{
+ "code": "Dresser_02",
+ "id": "dresser_02_flute",
+ "category": "DRESSERS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\DRESSERS\\Dresser_02.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 62,
+ "frames": [
+  1,
+  180
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Door_L_Hinge",
+   "CTRL_Door_R_Hinge",
+   "CTRL_Drawer_01",
+   "CTRL_Drawer_02",
+   "CTRL_Drawer_03"
+  ],
+  "moving_parts": [
+   "Door_L_Hinge_Knuckle_1",
+   "Door_L_Hinge_Knuckle_2",
+   "Door_L_Panel",
+   "Door_L_Panel_Knob_1",
+   "Door_R_Hinge_Knuckle_1",
+   "Door_R_Hinge_Knuckle_2",
+   "Door_R_Panel",
+   "Door_R_Panel_Knob_1",
+   "Drawer_01_Box_Back",
+   "Drawer_01_Box_Bottom",
+   "Drawer_01_Box_Front_Inner",
+   "Drawer_01_Box_Side_L",
+   "Drawer_01_Box_Side_R",
+   "Drawer_01_Front",
+   "Drawer_01_Front_Knob_1",
+   "Drawer_01_Runner_Slide_L",
+   "Drawer_01_Runner_Slide_R",
+   "Drawer_02_Box_Back",
+   "Drawer_02_Box_Bottom",
+   "Drawer_02_Box_Front_Inner",
+   "Drawer_02_Box_Side_L",
+   "Drawer_02_Box_Side_R",
+   "Drawer_02_Front",
+   "Drawer_02_Front_Knob_1",
+   "Drawer_02_Runner_Slide_L",
+   "Drawer_02_Runner_Slide_R",
+   "Drawer_03_Box_Back",
+   "Drawer_03_Box_Bottom",
+   "Drawer_03_Box_Front_Inner",
+   "Drawer_03_Box_Side_L",
+   "Drawer_03_Box_Side_R",
+   "Drawer_03_Front",
+   "Drawer_03_Front_Knob_1",
+   "Drawer_03_Runner_Slide_L",
+   "Drawer_03_Runner_Slide_R"
+  ],
+  "frames": [
+   1,
+   180
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 0,
+ "mesh_objects": 56,
+ "bake": {
+  "materials": [
+   "Lacquer_Cream",
+   "Brass_Brushed",
+   "Oak_Natural_X",
+   "Steel_Satin",
+   "Walnut_Dark_X",
+   "Textile_Ivory",
+   "Travertine"
+  ],
+  "procedural_materials": [
+   "Oak_Natural_X",
+   "Textile_Ivory",
+   "Travertine",
+   "Walnut_Dark_X"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 19,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 6.06
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 37.7,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 1117256,
+  "meshes": 56,
+  "nodes": 62,
+  "materials": 7,
+  "textures": 4,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "dresser_02_flute_basecolor"
+   }
+  ],
+  "triangles": 28720,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 5
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 56,
+  "materials": 7,
+  "materials_with_texture": 4,
+  "images": 1,
+  "actions": 1,
+  "dims_m": [
+   1.42,
+   0.488,
+   0.78
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 42.2,
+ "log": [
+  "animated: True moving parts: 35",
+  "bake done in 39.5 s {'size': 2048, 'surface_m2': 6.06}",
+  "model.glb 1117256 bytes 28720 tris"
+ ]
+}

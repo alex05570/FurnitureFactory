@@ -1,0 +1,146 @@
+00:00.031  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:01.718  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\ARMCHAIRS\Armchair_02.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 29.1 s {'size': 2048, 'surface_m2': 4.18}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:15:38 | INFO: Starting glTF 2.0 export
+22:15:38 | INFO: Extracting primitive: Arm_Pad_L
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Arm_Pad_R
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Back_Board
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Back_Bracket_L
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Back_Bracket_R
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Back_Cushion
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Back_Strap_L
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Back_Strap_R
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Bentwood_Frame_L
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Bentwood_Frame_R
+22:15:38 | INFO: Primitives created: 1
+22:15:38 | INFO: Extracting primitive: Floor_Stretcher_B
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Floor_Stretcher_F
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_L_B
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_L_F
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_R_B
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_R_F
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Board
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Cushion
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Cushion_Welt_Bottom
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Cushion_Welt_Top
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Rail_Back
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Rail_Front
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Finished glTF 2.0 export in 0.8104772567749023 s
+
+[export] model.glb 3353392 bytes 126472 tris
+22:15:39 | INFO: Starting glTF 2.0 export
+22:15:39 | INFO: Extracting primitive: Arm_Pad_L
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Arm_Pad_R
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Back_Board
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Back_Bracket_L
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Back_Bracket_R
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Back_Cushion
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Back_Strap_L
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Back_Strap_R
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Bentwood_Frame_L
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Bentwood_Frame_R
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Floor_Stretcher_B
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Floor_Stretcher_F
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_L_B
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_L_F
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_R_B
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Glide_R_F
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Board
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Cushion
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Cushion_Welt_Bottom
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Cushion_Welt_Top
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Rail_Back
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Extracting primitive: Seat_Rail_Front
+22:15:39 | INFO: Primitives created: 1
+22:15:39 | INFO: Finished glTF 2.0 export in 0.6047630310058594 s
+
+[export] model_lite.glb 1298032 bytes 37192 tris
+22:15:40 | INFO: Data are loaded, start creating Blender stuff
+22:15:40 | INFO: Blender create Mesh node Arm_Pad_L
+22:15:40 | INFO: Blender create Mesh node Arm_Pad_R
+22:15:40 | INFO: Blender create Mesh node Back_Board
+22:15:40 | INFO: Blender create Mesh node Back_Bracket_L
+22:15:40 | INFO: Blender create Mesh node Back_Bracket_R
+22:15:40 | INFO: Blender create Mesh node Back_Cushion
+22:15:40 | INFO: Blender create Mesh node Back_Strap_L
+22:15:40 | INFO: Blender create Mesh node Back_Strap_R
+22:15:40 | INFO: Blender create Mesh node Bentwood_Frame_L
+22:15:40 | INFO: Blender create Mesh node Bentwood_Frame_R
+22:15:40 | INFO: Blender create Mesh node Floor_Stretcher_B
+22:15:40 | INFO: Blender create Mesh node Floor_Stretcher_F
+22:15:40 | INFO: Blender create Mesh node Glide_L_B
+22:15:40 | INFO: Blender create Mesh node Glide_L_F
+22:15:40 | INFO: Blender create Mesh node Glide_R_B
+22:15:40 | INFO: Blender create Mesh node Glide_R_F
+22:15:40 | INFO: Blender create Mesh node Seat_Board
+22:15:40 | INFO: Blender create Mesh node Seat_Cushion
+22:15:40 | INFO: Blender create Mesh node Seat_Cushion_Welt_Bottom
+22:15:40 | INFO: Blender create Mesh node Seat_Cushion_Welt_Top
+22:15:40 | INFO: Blender create Mesh node Seat_Rail_Back
+22:15:40 | INFO: Blender create Mesh node Seat_Rail_Front
+22:15:40 | INFO: glTF import finished in 0.23s
+[export] DONE Armchair_02 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

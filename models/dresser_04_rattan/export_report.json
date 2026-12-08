@@ -1,0 +1,156 @@
+{
+ "code": "Dresser_04",
+ "id": "dresser_04_rattan",
+ "category": "DRESSERS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\DRESSERS\\Dresser_04.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 84,
+ "frames": [
+  1,
+  180
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Door_L_Hinge",
+   "CTRL_Door_R_Hinge",
+   "CTRL_Drawer_01",
+   "CTRL_Drawer_02",
+   "CTRL_Drawer_03"
+  ],
+  "moving_parts": [
+   "Door_L_Hinge_Knuckle_1",
+   "Door_L_Hinge_Knuckle_2",
+   "Door_L_Panel_Insert",
+   "Door_L_Panel_Rail_B",
+   "Door_L_Panel_Rail_T",
+   "Door_L_Panel_Stile_L",
+   "Door_L_Panel_Stile_L_Knob_1",
+   "Door_L_Panel_Stile_R",
+   "Door_R_Hinge_Knuckle_1",
+   "Door_R_Hinge_Knuckle_2",
+   "Door_R_Panel_Insert",
+   "Door_R_Panel_Rail_B",
+   "Door_R_Panel_Rail_T",
+   "Door_R_Panel_Stile_L",
+   "Door_R_Panel_Stile_L_Knob_1",
+   "Door_R_Panel_Stile_R",
+   "Drawer_01_Box_Back",
+   "Drawer_01_Box_Bottom",
+   "Drawer_01_Box_Front_Inner",
+   "Drawer_01_Box_Side_L",
+   "Drawer_01_Box_Side_R",
+   "Drawer_01_Front",
+   "Drawer_01_Front_Ring",
+   "Drawer_01_Front_Ring_Rose",
+   "Drawer_01_Runner_Slide_L",
+   "Drawer_01_Runner_Slide_R",
+   "Drawer_02_Box_Back",
+   "Drawer_02_Box_Bottom",
+   "Drawer_02_Box_Front_Inner",
+   "Drawer_02_Box_Side_L",
+   "Drawer_02_Box_Side_R",
+   "Drawer_02_Front",
+   "Drawer_02_Front_Ring",
+   "Drawer_02_Front_Ring_Rose",
+   "Drawer_02_Runner_Slide_L",
+   "Drawer_02_Runner_Slide_R",
+   "Drawer_03_Box_Back",
+   "Drawer_03_Box_Bottom",
+   "Drawer_03_Box_Front_Inner",
+   "Drawer_03_Box_Side_L",
+   "Drawer_03_Box_Side_R",
+   "Drawer_03_Front",
+   "Drawer_03_Front_Ring",
+   "Drawer_03_Front_Ring_Rose",
+   "Drawer_03_Runner_Slide_L",
+   "Drawer_03_Runner_Slide_R"
+  ],
+  "frames": [
+   1,
+   180
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 3,
+ "mesh_objects": 78,
+ "bake": {
+  "materials": [
+   "Oak_Natural_Z",
+   "Brass_Brushed",
+   "Cane_Webbing",
+   "Oak_Natural_X",
+   "Steel_Satin",
+   "Steel_Black_Matte",
+   "Lacquer_Milk"
+  ],
+  "procedural_materials": [
+   "Cane_Webbing",
+   "Oak_Natural_X",
+   "Oak_Natural_Z"
+  ],
+  "alpha_materials": [
+   "Cane_Webbing"
+  ],
+  "bake_objects": 40,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 15.37
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 60.8,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 5163808,
+  "meshes": 78,
+  "nodes": 84,
+  "materials": 7,
+  "textures": 3,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": "dresser_04_rattan_basecolor"
+   },
+   {
+    "mimeType": "image/png",
+    "name": "dresser_04_rattan_basecolor"
+   }
+  ],
+  "triangles": 23364,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 5
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 78,
+  "materials": 7,
+  "materials_with_texture": 3,
+  "images": 2,
+  "actions": 1,
+  "dims_m": [
+   1.52,
+   0.508,
+   0.81
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 112.9,
+ "log": [
+  "animated: True moving parts: 46",
+  "bake done in 110.9 s {'size': 2048, 'surface_m2': 15.37}",
+  "model.glb 5163808 bytes 23364 tris"
+ ]
+}

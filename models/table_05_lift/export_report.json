@@ -1,0 +1,128 @@
+{
+ "code": "Table_05",
+ "id": "table_05_lift",
+ "category": "TABLES",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\TABLES\\Table_05.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 36,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Lift_Arm_L1",
+   "CTRL_Lift_Arm_L2",
+   "CTRL_Lift_Arm_R1",
+   "CTRL_Lift_Arm_R2",
+   "CTRL_Top_Lift"
+  ],
+  "moving_parts": [
+   "Finger_Pull_L",
+   "Finger_Pull_R",
+   "Lift_Arm_L1",
+   "Lift_Arm_L1_Pin",
+   "Lift_Arm_L1_Top_Bracket",
+   "Lift_Arm_L2",
+   "Lift_Arm_L2_Pin",
+   "Lift_Arm_L2_Top_Bracket",
+   "Lift_Arm_R1",
+   "Lift_Arm_R1_Pin",
+   "Lift_Arm_R1_Top_Bracket",
+   "Lift_Arm_R2",
+   "Lift_Arm_R2_Pin",
+   "Lift_Arm_R2_Top_Bracket",
+   "Lift_Top",
+   "Top_Bowl"
+  ],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 0,
+ "mesh_objects": 30,
+ "bake": {
+  "materials": [
+   "Steel_Black_Matte",
+   "Walnut_Dark_X",
+   "Oak_Natural_X",
+   "Walnut_Dark_Z",
+   "Steel_Satin",
+   "Brass_Brushed",
+   "Lacquer_Milk",
+   "Lacquer_Taupe",
+   "Linen_Cream",
+   "Lacquer_Graphite",
+   "Boucle_Milk"
+  ],
+  "procedural_materials": [
+   "Boucle_Milk",
+   "Linen_Cream",
+   "Oak_Natural_X",
+   "Walnut_Dark_X",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 9,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 6.05
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 27.3,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 1081940,
+  "meshes": 30,
+  "nodes": 36,
+  "materials": 11,
+  "textures": 5,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "table_05_lift_basecolor"
+   }
+  ],
+  "triangles": 23280,
+  "animations": [
+   {
+    "name": "Подъём столешницы",
+    "duration_sec": 5,
+    "channels": 5
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 30,
+  "materials": 11,
+  "materials_with_texture": 5,
+  "images": 1,
+  "actions": 1,
+  "dims_m": [
+   1.1,
+   0.612,
+   0.473
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 34.3,
+ "log": [
+  "animated: True moving parts: 16",
+  "bake done in 31.8 s {'size': 2048, 'surface_m2': 6.05}",
+  "model.glb 1081940 bytes 23280 tris"
+ ]
+}

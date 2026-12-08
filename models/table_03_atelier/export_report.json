@@ -1,0 +1,100 @@
+{
+ "code": "Table_03",
+ "id": "table_03_atelier",
+ "category": "TABLES",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\TABLES\\Table_03.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 50,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 0,
+ "mesh_objects": 47,
+ "bake": {
+  "materials": [
+   "Oak_Natural_X",
+   "Brass_Brushed",
+   "Walnut_Dark_X",
+   "Leather_Cognac",
+   "Steel_Satin",
+   "Leather_Espresso",
+   "Oak_Natural_Z",
+   "Lacquer_Taupe",
+   "Linen_Cream",
+   "Oak_Natural_Y"
+  ],
+  "procedural_materials": [
+   "Leather_Cognac",
+   "Leather_Espresso",
+   "Linen_Cream",
+   "Oak_Natural_X",
+   "Oak_Natural_Y",
+   "Oak_Natural_Z",
+   "Walnut_Dark_X"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 31,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 7.83
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 50.6,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 831344,
+  "meshes": 47,
+  "nodes": 50,
+  "materials": 10,
+  "textures": 7,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "table_03_atelier_basecolor"
+   }
+  ],
+  "triangles": 9080,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 47,
+  "materials": 10,
+  "materials_with_texture": 7,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   1.4,
+   0.7,
+   0.806
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 56.7,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 54.2 s {'size': 2048, 'surface_m2': 7.83}",
+  "model.glb 831344 bytes 9080 tris"
+ ]
+}

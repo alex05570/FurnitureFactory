@@ -1,0 +1,326 @@
+00:00.032  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:01.657  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\SOFAS\Sofa_03.blend"
+[export] animated: True moving parts: 34
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 74.4 s {'size': 2048, 'surface_m2': 9.42}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:12:49 | INFO: Starting glTF 2.0 export
+22:12:49 | INFO: Extracting primitive: Back_Mattress
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_01
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_02
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_03
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_04
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_05
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_06
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_07
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_08
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_09
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_10
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Mattress_Button_11
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Fold_Leg_L
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Fold_Leg_L_Foot
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Fold_Leg_R
+22:12:49 | INFO: Primitives created: 1
+22:12:49 | INFO: Extracting primitive: Back_Fold_Leg_R_Foot
+22:12:49 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Bolster_L
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Bolster_L_Button_B
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Bolster_L_Button_F
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Bolster_R
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Bolster_R_Button_B
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Bolster_R_Button_F
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_01
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_02
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_03
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_04
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_05
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_06
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_07
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_08
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_09
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_10
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Seat_Mattress_Button_11
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Rail_Back
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Rail_Front
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Rail_L
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Rail_R
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Slat_1
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Slat_2
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Slat_3
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Slat_4
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Frame_Slat_5
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Hinge_Plate_L
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Hinge_Plate_R
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_LB
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_LB_Brass_Cap
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_LF
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_LF_Brass_Cap
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_RB
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_RB_Brass_Cap
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_RF
+22:12:50 | INFO: Primitives created: 1
+22:12:50 | INFO: Extracting primitive: Leg_RF_Brass_Cap
+22:12:50 | INFO: Primitives created: 1
+22:12:51 | INFO: Finished glTF 2.0 export in 1.8261973857879639 s
+
+[export] model.glb 6655128 bytes 266564 tris
+22:12:51 | INFO: Starting glTF 2.0 export
+22:12:51 | INFO: Extracting primitive: Back_Mattress
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_01
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_02
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_03
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_04
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_05
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_06
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_07
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_08
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_09
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_10
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Mattress_Button_11
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Fold_Leg_L
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Fold_Leg_L_Foot
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Fold_Leg_R
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Back_Fold_Leg_R_Foot
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Bolster_L
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Bolster_L_Button_B
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Bolster_L_Button_F
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Bolster_R
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Bolster_R_Button_B
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Bolster_R_Button_F
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_01
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_02
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_03
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_04
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_05
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_06
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_07
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_08
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_09
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_10
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Seat_Mattress_Button_11
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Rail_Back
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Rail_Front
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Rail_L
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Rail_R
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Slat_1
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Slat_2
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Slat_3
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Slat_4
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Frame_Slat_5
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Hinge_Plate_L
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Hinge_Plate_R
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_LB
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_LB_Brass_Cap
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_LF
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_LF_Brass_Cap
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_RB
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_RB_Brass_Cap
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_RF
+22:12:51 | INFO: Primitives created: 1
+22:12:51 | INFO: Extracting primitive: Leg_RF_Brass_Cap
+22:12:51 | INFO: Primitives created: 1
+22:12:52 | INFO: Finished glTF 2.0 export in 0.835839033126831 s
+
+[export] model_lite.glb 2138860 bytes 72148 tris
+22:12:52 | INFO: Data are loaded, start creating Blender stuff
+22:12:52 | INFO: Blender create Mesh node Back_Mattress
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_01
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_02
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_03
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_04
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_05
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_06
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_07
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_08
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_09
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_10
+22:12:52 | INFO: Blender create Mesh node Back_Mattress_Button_11
+22:12:52 | INFO: Blender create Mesh node Back_Fold_Leg_L
+22:12:52 | INFO: Blender create Mesh node Back_Fold_Leg_L_Foot
+22:12:52 | INFO: Blender create Mesh node Back_Fold_Leg_R
+22:12:52 | INFO: Blender create Mesh node Back_Fold_Leg_R_Foot
+22:12:52 | INFO: Blender create Mesh node Bolster_L
+22:12:52 | INFO: Blender create Mesh node Bolster_L_Button_B
+22:12:52 | INFO: Blender create Mesh node Bolster_L_Button_F
+22:12:52 | INFO: Blender create Mesh node Bolster_R
+22:12:52 | INFO: Blender create Mesh node Bolster_R_Button_B
+22:12:52 | INFO: Blender create Mesh node Bolster_R_Button_F
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_01
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_02
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_03
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_04
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_05
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_06
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_07
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_08
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_09
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_10
+22:12:52 | INFO: Blender create Mesh node Seat_Mattress_Button_11
+22:12:52 | INFO: Blender create Mesh node Frame_Rail_Back
+22:12:52 | INFO: Blender create Mesh node Frame_Rail_Front
+22:12:52 | INFO: Blender create Mesh node Frame_Rail_L
+22:12:52 | INFO: Blender create Mesh node Frame_Rail_R
+22:12:52 | INFO: Blender create Mesh node Frame_Slat_1
+22:12:52 | INFO: Blender create Mesh node Frame_Slat_2
+22:12:52 | INFO: Blender create Mesh node Frame_Slat_3
+22:12:52 | INFO: Blender create Mesh node Frame_Slat_4
+22:12:52 | INFO: Blender create Mesh node Frame_Slat_5
+22:12:52 | INFO: Blender create Mesh node Hinge_Plate_L
+22:12:52 | INFO: Blender create Mesh node Hinge_Plate_R
+22:12:52 | INFO: Blender create Mesh node Leg_LB
+22:12:52 | INFO: Blender create Mesh node Leg_LB_Brass_Cap
+22:12:52 | INFO: Blender create Mesh node Leg_LF
+22:12:52 | INFO: Blender create Mesh node Leg_LF_Brass_Cap
+22:12:52 | INFO: Blender create Mesh node Leg_RB
+22:12:52 | INFO: Blender create Mesh node Leg_RB_Brass_Cap
+22:12:52 | INFO: Blender create Mesh node Leg_RF
+22:12:52 | INFO: Blender create Mesh node Leg_RF_Brass_Cap
+22:12:52 | INFO: glTF import finished in 0.46s
+[export] DONE Sofa_03 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

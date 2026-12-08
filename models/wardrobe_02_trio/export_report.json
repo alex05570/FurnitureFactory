@@ -1,0 +1,175 @@
+{
+ "code": "Wardrobe_02",
+ "id": "wardrobe_02_trio",
+ "category": "WARDROBES",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\WARDROBES\\Wardrobe_02.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 96,
+ "frames": [
+  1,
+  180
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Door_L_Hinge",
+   "CTRL_Door_M_Hinge",
+   "CTRL_Door_R_Hinge"
+  ],
+  "moving_parts": [
+   "Door_L_Hinge_Knuckle_1",
+   "Door_L_Hinge_Knuckle_2",
+   "Door_L_Hinge_Knuckle_3",
+   "Door_L_Panel_Rail_B",
+   "Door_L_Panel_Rail_T",
+   "Door_L_Panel_Raised_Panel",
+   "Door_L_Panel_Stile_L",
+   "Door_L_Panel_Stile_L_Handle",
+   "Door_L_Panel_Stile_R",
+   "Door_M_Hinge_Knuckle_1",
+   "Door_M_Hinge_Knuckle_2",
+   "Door_M_Hinge_Knuckle_3",
+   "Door_M_Panel_Rail_B",
+   "Door_M_Panel_Rail_T",
+   "Door_M_Panel_Raised_Panel",
+   "Door_M_Panel_Stile_L",
+   "Door_M_Panel_Stile_L_Handle",
+   "Door_M_Panel_Stile_R",
+   "Door_R_Hinge_Knuckle_1",
+   "Door_R_Hinge_Knuckle_2",
+   "Door_R_Hinge_Knuckle_3",
+   "Door_R_Panel_Rail_B",
+   "Door_R_Panel_Rail_T",
+   "Door_R_Panel_Raised_Panel",
+   "Door_R_Panel_Stile_L",
+   "Door_R_Panel_Stile_L_Handle",
+   "Door_R_Panel_Stile_R"
+  ],
+  "frames": [
+   1,
+   180
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 17,
+ "mesh_objects": 92,
+ "bake": {
+  "materials": [
+   "Lacquer_Milk",
+   "Linen_Cream",
+   "Lacquer_Taupe",
+   "Lacquer_Cream",
+   "Brass_Brushed",
+   "Textile_Ivory",
+   "Textile_Terracotta",
+   "Textile_Charcoal",
+   "Linen_Milk",
+   "Textile_Sage",
+   "Hanger_Beech",
+   "Steel_Satin",
+   "Walnut_Dark_Z",
+   "Leather_Cream",
+   "Leather_Cognac"
+  ],
+  "procedural_materials": [
+   "Hanger_Beech",
+   "Leather_Cognac",
+   "Leather_Cream",
+   "Linen_Cream",
+   "Linen_Milk",
+   "Textile_Charcoal",
+   "Textile_Ivory",
+   "Textile_Sage",
+   "Textile_Terracotta",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 34,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 9.79
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 54.7,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 4417240,
+  "meshes": 92,
+  "nodes": 96,
+  "materials": 15,
+  "textures": 10,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "wardrobe_02_trio_basecolor"
+   }
+  ],
+  "triangles": 160552,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 3
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "model_lite": {
+  "bytes": 1985724,
+  "meshes": 92,
+  "nodes": 96,
+  "materials": 15,
+  "textures": 10,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "wardrobe_02_trio_basecolor"
+   }
+  ],
+  "triangles": 59500,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 3
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 92,
+  "materials": 15,
+  "materials_with_texture": 10,
+  "images": 1,
+  "actions": 1,
+  "dims_m": [
+   1.5,
+   0.633,
+   2.2
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 64.0,
+ "log": [
+  "animated: True moving parts: 27",
+  "bake done in 56.2 s {'size': 2048, 'surface_m2': 9.79}",
+  "model.glb 4417240 bytes 160552 tris",
+  "model_lite.glb 1985724 bytes 59500 tris"
+ ]
+}

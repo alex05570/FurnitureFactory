@@ -1,0 +1,74 @@
+00:00.031  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.406  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\TABLES\Table_04.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 28.5 s {'size': 2048, 'surface_m2': 3.44}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:21:27 | INFO: Starting glTF 2.0 export
+22:21:27 | INFO: Extracting primitive: Arch_L
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Arch_L_Brass_Inlay_In
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Arch_L_Brass_Inlay_Out
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Arch_R
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Arch_R_Brass_Inlay_In
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Arch_R_Brass_Inlay_Out
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Book_1
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Book_2
+22:21:27 | INFO: Primitives created: 1
+22:21:27 | INFO: Extracting primitive: Book_3
+22:21:27 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Low_Bowl
+22:21:28 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Low_Shelf
+22:21:28 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Marble_Top
+22:21:28 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Sculpture_Sphere
+22:21:28 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Sculpture_Sphere_Stand
+22:21:28 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Shelf_Batten_L
+22:21:28 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Shelf_Batten_R
+22:21:28 | INFO: Primitives created: 1
+22:21:28 | INFO: Extracting primitive: Tall_Vase
+22:21:28 | INFO: Primitives created: 1
+22:21:29 | INFO: Finished glTF 2.0 export in 1.4705984592437744 s
+
+[export] model.glb 827332 bytes 15308 tris
+22:21:29 | INFO: Data are loaded, start creating Blender stuff
+22:21:29 | INFO: Blender create Mesh node Arch_L
+22:21:29 | INFO: Blender create Mesh node Arch_L_Brass_Inlay_In
+22:21:29 | INFO: Blender create Mesh node Arch_L_Brass_Inlay_Out
+22:21:29 | INFO: Blender create Mesh node Arch_R
+22:21:29 | INFO: Blender create Mesh node Arch_R_Brass_Inlay_In
+22:21:29 | INFO: Blender create Mesh node Arch_R_Brass_Inlay_Out
+22:21:29 | INFO: Blender create Mesh node Book_1
+22:21:29 | INFO: Blender create Mesh node Book_2
+22:21:29 | INFO: Blender create Mesh node Book_3
+22:21:29 | INFO: Blender create Mesh node Low_Bowl
+22:21:29 | INFO: Blender create Mesh node Low_Shelf
+22:21:29 | INFO: Blender create Mesh node Marble_Top
+22:21:29 | INFO: Blender create Mesh node Sculpture_Sphere
+22:21:29 | INFO: Blender create Mesh node Sculpture_Sphere_Stand
+22:21:29 | INFO: Blender create Mesh node Shelf_Batten_L
+22:21:29 | INFO: Blender create Mesh node Shelf_Batten_R
+22:21:29 | INFO: Blender create Mesh node Tall_Vase
+22:21:29 | INFO: glTF import finished in 0.08s
+[export] DONE Table_04 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

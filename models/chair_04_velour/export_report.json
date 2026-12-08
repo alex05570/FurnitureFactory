@@ -1,0 +1,115 @@
+{
+ "code": "Chair_04",
+ "id": "chair_04_velour",
+ "category": "CHAIRS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\CHAIRS\\Chair_04.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 18,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 4,
+ "mesh_objects": 17,
+ "bake": {
+  "materials": [
+   "Velour_Caramel",
+   "Velour_Sand",
+   "Walnut_Dark_Z",
+   "Walnut_Dark_X",
+   "Brass_Brushed"
+  ],
+  "procedural_materials": [
+   "Velour_Caramel",
+   "Velour_Sand",
+   "Walnut_Dark_X",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 13,
+  "atlas": {
+   "size": 1024,
+   "surface_m2": 1.39
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 6.1,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 2641504,
+  "meshes": 17,
+  "nodes": 18,
+  "materials": 5,
+  "textures": 4,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "chair_04_velour_basecolor"
+   }
+  ],
+  "triangles": 108932,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "model_lite": {
+  "bytes": 899104,
+  "meshes": 17,
+  "nodes": 18,
+  "materials": 5,
+  "textures": 4,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "chair_04_velour_basecolor"
+   }
+  ],
+  "triangles": 32612,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 17,
+  "materials": 5,
+  "materials_with_texture": 4,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   0.468,
+   0.565,
+   0.912
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 10.4,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 8.2 s {'size': 1024, 'surface_m2': 1.39}",
+  "model.glb 2641504 bytes 108932 tris",
+  "model_lite.glb 899104 bytes 32612 tris"
+ ]
+}

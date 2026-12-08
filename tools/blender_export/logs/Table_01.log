@@ -1,0 +1,59 @@
+00:00.063  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:03.313  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\TABLES\Table_01.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 41.3 s {'size': 2048, 'surface_m2': 6.18}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:18:40 | INFO: Starting glTF 2.0 export
+22:18:41 | INFO: Extracting primitive: Centre_Bowl
+22:18:41 | INFO: Primitives created: 1
+22:18:41 | INFO: Extracting primitive: Cross_Batten_L
+22:18:41 | INFO: Primitives created: 1
+22:18:41 | INFO: Extracting primitive: Cross_Batten_R
+22:18:41 | INFO: Primitives created: 1
+22:18:42 | INFO: Extracting primitive: Pedestal_L
+22:18:42 | INFO: Primitives created: 1
+22:18:42 | INFO: Extracting primitive: Pedestal_L_Brass_Ring
+22:18:42 | INFO: Primitives created: 1
+22:18:42 | INFO: Extracting primitive: Pedestal_L_Felt
+22:18:42 | INFO: Primitives created: 1
+22:18:42 | INFO: Extracting primitive: Pedestal_R
+22:18:42 | INFO: Primitives created: 1
+22:18:42 | INFO: Extracting primitive: Pedestal_R_Brass_Ring
+22:18:42 | INFO: Primitives created: 1
+22:18:42 | INFO: Extracting primitive: Pedestal_R_Felt
+22:18:42 | INFO: Primitives created: 1
+22:18:42 | INFO: Extracting primitive: Stretcher_Beam
+22:18:43 | INFO: Primitives created: 1
+22:18:43 | INFO: Extracting primitive: Table_Top
+22:18:43 | INFO: Primitives created: 1
+22:18:43 | INFO: Extracting primitive: Vase
+22:18:43 | INFO: Primitives created: 1
+22:18:43 | INFO: Finished glTF 2.0 export in 2.2905797958374023 s
+
+[export] model.glb 1138420 bytes 19248 tris
+22:18:43 | INFO: Data are loaded, start creating Blender stuff
+22:18:43 | INFO: Blender create Mesh node Centre_Bowl
+22:18:43 | INFO: Blender create Mesh node Cross_Batten_L
+22:18:43 | INFO: Blender create Mesh node Cross_Batten_R
+22:18:43 | INFO: Blender create Mesh node Pedestal_L
+22:18:43 | INFO: Blender create Mesh node Pedestal_L_Brass_Ring
+22:18:43 | INFO: Blender create Mesh node Pedestal_L_Felt
+22:18:43 | INFO: Blender create Mesh node Pedestal_R
+22:18:43 | INFO: Blender create Mesh node Pedestal_R_Brass_Ring
+22:18:43 | INFO: Blender create Mesh node Pedestal_R_Felt
+22:18:43 | INFO: Blender create Mesh node Stretcher_Beam
+22:18:43 | INFO: Blender create Mesh node Table_Top
+22:18:43 | INFO: Blender create Mesh node Vase
+22:18:43 | INFO: glTF import finished in 0.11s
+[export] DONE Table_01 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

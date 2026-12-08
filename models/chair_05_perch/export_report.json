@@ -1,0 +1,93 @@
+{
+ "code": "Chair_05",
+ "id": "chair_05_perch",
+ "category": "CHAIRS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\CHAIRS\\Chair_05.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 19,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 11,
+ "mesh_objects": 18,
+ "bake": {
+  "materials": [
+   "Oak_Natural_X",
+   "Oak_Natural_Z",
+   "Brass_Brushed",
+   "Oak_Natural_Y",
+   "Felt_Pad",
+   "Leather_Cognac",
+   "Leather_Espresso"
+  ],
+  "procedural_materials": [
+   "Leather_Cognac",
+   "Leather_Espresso",
+   "Oak_Natural_X",
+   "Oak_Natural_Y",
+   "Oak_Natural_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 13,
+  "atlas": {
+   "size": 1024,
+   "surface_m2": 1.13
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 19.3,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 703108,
+  "meshes": 18,
+  "nodes": 19,
+  "materials": 7,
+  "textures": 5,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "chair_05_perch_basecolor"
+   }
+  ],
+  "triangles": 19504,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 18,
+  "materials": 7,
+  "materials_with_texture": 5,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   0.469,
+   0.472,
+   0.859
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 22.7,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 20.5 s {'size': 1024, 'surface_m2': 1.13}",
+  "model.glb 703108 bytes 19504 tris"
+ ]
+}

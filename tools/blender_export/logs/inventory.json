@@ -1,0 +1,1193 @@
+[
+ {
+  "code": "Sofa_01",
+  "id": "sofa_01_lumen",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 6467592,
+   "meshes": 34,
+   "nodes": 41,
+   "materials": 6,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 247404,
+   "uv_primitives": "20/34",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2365264,
+   "meshes": 34,
+   "nodes": 41,
+   "materials": 6,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 68988,
+   "uv_primitives": "20/34",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Sofa_02",
+  "id": "sofa_02_dune",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 6564472,
+   "meshes": 41,
+   "nodes": 52,
+   "materials": 8,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 267152,
+   "uv_primitives": "20/41",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 10
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 10
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2125328,
+   "meshes": 41,
+   "nodes": 52,
+   "materials": 8,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 74624,
+   "uv_primitives": "20/41",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 10
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 10
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Sofa_03",
+  "id": "sofa_03_clack",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 6655016,
+   "meshes": 53,
+   "nodes": 58,
+   "materials": 8,
+   "materials_textured": 5,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 266564,
+   "uv_primitives": "41/53",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 4
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 4
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2138748,
+   "meshes": 53,
+   "nodes": 58,
+   "materials": 8,
+   "materials_textured": 5,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 72148,
+   "uv_primitives": "41/53",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 4
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 4
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Sofa_04",
+  "id": "sofa_04_mira",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 7364508,
+   "meshes": 39,
+   "nodes": 42,
+   "materials": 8,
+   "materials_textured": 7,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 282524,
+   "uv_primitives": "35/39",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 2
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 2
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2709212,
+   "meshes": 39,
+   "nodes": 42,
+   "materials": 8,
+   "materials_textured": 7,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 79772,
+   "uv_primitives": "35/39",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 2
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 2
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Sofa_05",
+  "id": "sofa_05_nube",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 7184724,
+   "meshes": 34,
+   "nodes": 41,
+   "materials": 6,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 273524,
+   "uv_primitives": "20/34",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2588300,
+   "meshes": 34,
+   "nodes": 41,
+   "materials": 6,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 74084,
+   "uv_primitives": "20/34",
+   "animations": [
+    {
+     "name": "Раскладывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    },
+    {
+     "name": "Складывание",
+     "duration_sec": 5.0,
+     "channels": 6
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Armchair_01",
+  "id": "armchair_01_orb",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2265220,
+   "meshes": 11,
+   "nodes": 12,
+   "materials": 5,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 64236,
+   "uv_primitives": "8/11",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Armchair_02",
+  "id": "armchair_02_sled",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 3353280,
+   "meshes": 22,
+   "nodes": 23,
+   "materials": 7,
+   "materials_textured": 5,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 126472,
+   "uv_primitives": "16/22",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1297924,
+   "meshes": 22,
+   "nodes": 23,
+   "materials": 7,
+   "materials_textured": 5,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 37192,
+   "uv_primitives": "16/22",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Armchair_03",
+  "id": "armchair_03_cocoon",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 3218112,
+   "meshes": 22,
+   "nodes": 23,
+   "materials": 4,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 127968,
+   "uv_primitives": "18/22",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1065124,
+   "meshes": 22,
+   "nodes": 23,
+   "materials": 4,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 35696,
+   "uv_primitives": "18/22",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Armchair_04",
+  "id": "armchair_04_frame",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2285444,
+   "meshes": 42,
+   "nodes": 43,
+   "materials": 9,
+   "materials_textured": 7,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 75888,
+   "uv_primitives": "30/42",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Armchair_05",
+  "id": "armchair_05_slouch",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2269572,
+   "meshes": 11,
+   "nodes": 12,
+   "materials": 5,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 78448,
+   "uv_primitives": "7/11",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Table_01",
+  "id": "table_01_ellipse",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1138312,
+   "meshes": 12,
+   "nodes": 13,
+   "materials": 7,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 19248,
+   "uv_primitives": "7/12",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Table_02",
+  "id": "table_02_pebble",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 786560,
+   "meshes": 40,
+   "nodes": 41,
+   "materials": 9,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 10776,
+   "uv_primitives": "34/40",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Table_03",
+  "id": "table_03_atelier",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 831148,
+   "meshes": 47,
+   "nodes": 50,
+   "materials": 10,
+   "materials_textured": 7,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 9080,
+   "uv_primitives": "31/47",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Table_04",
+  "id": "table_04_arc",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 827220,
+   "meshes": 17,
+   "nodes": 18,
+   "materials": 10,
+   "materials_textured": 5,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 15308,
+   "uv_primitives": "11/17",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Table_05",
+  "id": "table_05_lift",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1081744,
+   "meshes": 30,
+   "nodes": 36,
+   "materials": 11,
+   "materials_textured": 5,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 23280,
+   "uv_primitives": "9/30",
+   "animations": [
+    {
+     "name": "Подъём столешницы",
+     "duration_sec": 5.0,
+     "channels": 5
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Dresser_01",
+  "id": "dresser_01_line",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1168016,
+   "meshes": 85,
+   "nodes": 92,
+   "materials": 5,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 16652,
+   "uv_primitives": "57/85",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 6
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Dresser_02",
+  "id": "dresser_02_flute",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1117064,
+   "meshes": 56,
+   "nodes": 62,
+   "materials": 7,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 28720,
+   "uv_primitives": "19/56",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 5
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Dresser_03",
+  "id": "dresser_03_curve",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1176696,
+   "meshes": 83,
+   "nodes": 89,
+   "materials": 6,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 19828,
+   "uv_primitives": "50/83",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 5
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Dresser_04",
+  "id": "dresser_04_rattan",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 5163612,
+   "meshes": 78,
+   "nodes": 84,
+   "materials": 7,
+   "materials_textured": 3,
+   "images": [
+    "image/png",
+    "image/png"
+   ],
+   "triangles": 23364,
+   "uv_primitives": "43/78",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 5
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Dresser_05",
+  "id": "dresser_05_stack",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1253824,
+   "meshes": 102,
+   "nodes": 111,
+   "materials": 7,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 21480,
+   "uv_primitives": "61/102",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 8
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Wardrobe_01",
+  "id": "wardrobe_01_duo",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 3039732,
+   "meshes": 50,
+   "nodes": 53,
+   "materials": 12,
+   "materials_textured": 8,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 97968,
+   "uv_primitives": "40/50",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 2
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Wardrobe_02",
+  "id": "wardrobe_02_trio",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 4417044,
+   "meshes": 92,
+   "nodes": 96,
+   "materials": 15,
+   "materials_textured": 10,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 160552,
+   "uv_primitives": "44/92",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 3
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1985528,
+   "meshes": 92,
+   "nodes": 96,
+   "materials": 15,
+   "materials_textured": 10,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 59500,
+   "uv_primitives": "44/92",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 3
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Wardrobe_03",
+  "id": "wardrobe_03_reflect",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 3250980,
+   "meshes": 60,
+   "nodes": 63,
+   "materials": 17,
+   "materials_textured": 10,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 110520,
+   "uv_primitives": "41/60",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 2
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1614208,
+   "meshes": 60,
+   "nodes": 63,
+   "materials": 17,
+   "materials_textured": 10,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 40536,
+   "uv_primitives": "41/60",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 2
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Wardrobe_04",
+  "id": "wardrobe_04_atelier",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 3499716,
+   "meshes": 92,
+   "nodes": 97,
+   "materials": 15,
+   "materials_textured": 10,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 116276,
+   "uv_primitives": "46/92",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 4
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1790632,
+   "meshes": 92,
+   "nodes": 97,
+   "materials": 15,
+   "materials_textured": 10,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 44892,
+   "uv_primitives": "46/92",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 4
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Wardrobe_05",
+  "id": "wardrobe_05_combo",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 3420044,
+   "meshes": 131,
+   "nodes": 138,
+   "materials": 20,
+   "materials_textured": 11,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 110156,
+   "uv_primitives": "68/131",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 6
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_transmission",
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1901292,
+   "meshes": 131,
+   "nodes": 138,
+   "materials": 20,
+   "materials_textured": 11,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 47476,
+   "uv_primitives": "68/131",
+   "animations": [
+    {
+     "name": "Открыть и закрыть",
+     "duration_sec": 6.0,
+     "channels": 6
+    }
+   ],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_transmission",
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Chair_01",
+  "id": "chair_01_arc",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 940132,
+   "meshes": 22,
+   "nodes": 23,
+   "materials": 7,
+   "materials_textured": 6,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 31104,
+   "uv_primitives": "18/22",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Chair_02",
+  "id": "chair_02_cantilever",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1597560,
+   "meshes": 11,
+   "nodes": 12,
+   "materials": 5,
+   "materials_textured": 3,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 60904,
+   "uv_primitives": "7/11",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Chair_03",
+  "id": "chair_03_shell",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 1424328,
+   "meshes": 11,
+   "nodes": 12,
+   "materials": 4,
+   "materials_textured": 2,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 57772,
+   "uv_primitives": "6/11",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Chair_04",
+  "id": "chair_04_velour",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 2641392,
+   "meshes": 17,
+   "nodes": 18,
+   "materials": 5,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 108932,
+   "uv_primitives": "13/17",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  },
+  "model_lite.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 898992,
+   "meshes": 17,
+   "nodes": 18,
+   "materials": 5,
+   "materials_textured": 4,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 32612,
+   "uv_primitives": "13/17",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+   ],
+   "has_position_bounds": true
+  }
+ },
+ {
+  "code": "Chair_05",
+  "id": "chair_05_perch",
+  "model.glb": {
+   "errors": [],
+   "warnings": [],
+   "bytes": 703000,
+   "meshes": 18,
+   "nodes": 19,
+   "materials": 7,
+   "materials_textured": 5,
+   "images": [
+    "image/jpeg"
+   ],
+   "triangles": 19504,
+   "uv_primitives": "14/18",
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_clearcoat"
+   ],
+   "has_position_bounds": true
+  }
+ }
+]

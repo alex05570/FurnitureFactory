@@ -1,0 +1,51 @@
+00:00.032  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:01.844  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\CHAIRS\Chair_03.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 4.9 s {'size': 1024, 'surface_m2': 0.51}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:36:10 | INFO: Starting glTF 2.0 export
+22:36:10 | INFO: Extracting primitive: Leg_LB
+22:36:10 | INFO: Primitives created: 1
+22:36:10 | INFO: Extracting primitive: Leg_LB_Brass_Foot
+22:36:10 | INFO: Primitives created: 1
+22:36:10 | INFO: Extracting primitive: Leg_LF
+22:36:10 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Leg_LF_Brass_Foot
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Leg_RB
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Leg_RB_Brass_Foot
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Leg_RF
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Leg_RF_Brass_Foot
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Moulded_Shell
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Mount_Plate
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Extracting primitive: Seat_Pad
+22:36:11 | INFO: Primitives created: 1
+22:36:11 | INFO: Finished glTF 2.0 export in 0.28637099266052246 s
+
+[export] model.glb 1424440 bytes 57772 tris
+22:36:11 | INFO: Data are loaded, start creating Blender stuff
+22:36:11 | INFO: Blender create Mesh node Leg_LB
+22:36:11 | INFO: Blender create Mesh node Leg_LB_Brass_Foot
+22:36:11 | INFO: Blender create Mesh node Leg_LF
+22:36:11 | INFO: Blender create Mesh node Leg_LF_Brass_Foot
+22:36:11 | INFO: Blender create Mesh node Leg_RB
+22:36:11 | INFO: Blender create Mesh node Leg_RB_Brass_Foot
+22:36:11 | INFO: Blender create Mesh node Leg_RF
+22:36:11 | INFO: Blender create Mesh node Leg_RF_Brass_Foot
+22:36:11 | INFO: Blender create Mesh node Moulded_Shell
+22:36:11 | INFO: Blender create Mesh node Mount_Plate
+22:36:11 | INFO: Blender create Mesh node Seat_Pad
+22:36:11 | INFO: glTF import finished in 0.10s
+[export] DONE Chair_03 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

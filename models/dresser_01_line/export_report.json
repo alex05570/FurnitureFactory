@@ -1,0 +1,157 @@
+{
+ "code": "Dresser_01",
+ "id": "dresser_01_line",
+ "category": "DRESSERS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\DRESSERS\\Dresser_01.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 92,
+ "frames": [
+  1,
+  180
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Drawer_01",
+   "CTRL_Drawer_02",
+   "CTRL_Drawer_03",
+   "CTRL_Drawer_04",
+   "CTRL_Drawer_05",
+   "CTRL_Drawer_06"
+  ],
+  "moving_parts": [
+   "Drawer_01_Box_Back",
+   "Drawer_01_Box_Bottom",
+   "Drawer_01_Box_Front_Inner",
+   "Drawer_01_Box_Side_L",
+   "Drawer_01_Box_Side_R",
+   "Drawer_01_Front",
+   "Drawer_01_Front_Grip_Profile",
+   "Drawer_01_Runner_Slide_L",
+   "Drawer_01_Runner_Slide_L.001",
+   "Drawer_02_Box_Back",
+   "Drawer_02_Box_Bottom",
+   "Drawer_02_Box_Front_Inner",
+   "Drawer_02_Box_Side_L",
+   "Drawer_02_Box_Side_R",
+   "Drawer_02_Front",
+   "Drawer_02_Front_Grip_Profile",
+   "Drawer_02_Runner_Slide_L",
+   "Drawer_02_Runner_Slide_R",
+   "Drawer_03_Box_Back",
+   "Drawer_03_Box_Bottom",
+   "Drawer_03_Box_Front_Inner",
+   "Drawer_03_Box_Side_L",
+   "Drawer_03_Box_Side_R",
+   "Drawer_03_Front",
+   "Drawer_03_Front_Grip_Profile",
+   "Drawer_03_Runner_Slide_L",
+   "Drawer_03_Runner_Slide_L.001",
+   "Drawer_04_Box_Back",
+   "Drawer_04_Box_Bottom",
+   "Drawer_04_Box_Front_Inner",
+   "Drawer_04_Box_Side_L",
+   "Drawer_04_Box_Side_R",
+   "Drawer_04_Front",
+   "Drawer_04_Front_Grip_Profile",
+   "Drawer_04_Runner_Slide_L",
+   "Drawer_04_Runner_Slide_R",
+   "Drawer_05_Box_Back",
+   "Drawer_05_Box_Bottom",
+   "Drawer_05_Box_Front_Inner",
+   "Drawer_05_Box_Side_L",
+   "Drawer_05_Box_Side_R",
+   "Drawer_05_Front",
+   "Drawer_05_Front_Grip_Profile",
+   "Drawer_05_Runner_Slide_L",
+   "Drawer_05_Runner_Slide_L.001",
+   "Drawer_06_Box_Back",
+   "Drawer_06_Box_Bottom",
+   "Drawer_06_Box_Front_Inner",
+   "Drawer_06_Box_Side_L",
+   "Drawer_06_Box_Side_R",
+   "Drawer_06_Front",
+   "Drawer_06_Front_Grip_Profile",
+   "Drawer_06_Runner_Slide_L",
+   "Drawer_06_Runner_Slide_R"
+  ],
+  "frames": [
+   1,
+   180
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 0,
+ "mesh_objects": 85,
+ "bake": {
+  "materials": [
+   "Walnut_Dark_Z",
+   "Oak_Natural_X",
+   "Walnut_Dark_X",
+   "Steel_Satin",
+   "Brass_Brushed"
+  ],
+  "procedural_materials": [
+   "Oak_Natural_X",
+   "Walnut_Dark_X",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 57,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 17.27
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 79.3,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 1168212,
+  "meshes": 85,
+  "nodes": 92,
+  "materials": 5,
+  "textures": 3,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "dresser_01_line_basecolor"
+   }
+  ],
+  "triangles": 16652,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 6
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 85,
+  "materials": 5,
+  "materials_with_texture": 3,
+  "images": 1,
+  "actions": 1,
+  "dims_m": [
+   1.22,
+   0.496,
+   0.805
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 84.8,
+ "log": [
+  "animated: True moving parts: 54",
+  "bake done in 81.6 s {'size': 2048, 'surface_m2': 17.27}",
+  "model.glb 1168212 bytes 16652 tris"
+ ]
+}

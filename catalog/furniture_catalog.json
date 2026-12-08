@@ -1,0 +1,1314 @@
+{
+  "version": 1,
+  "source": "FURNITURE_COLLECTION_30_MODELS",
+  "note": "Сгенерировано tools/blender_export/build_catalog.py. Анимации — по факту экспорта (export_report.json).",
+  "products": [
+    {
+      "id": "sofa_01_lumen",
+      "code": "Sofa_01",
+      "name": "Диван «Lumen»",
+      "type": "Трёхместный диван-еврокнижка",
+      "category": "SOFAS",
+      "shortDescription": "Мягкий трёхместный диван-еврокнижка в молочном букле",
+      "description": "Мягкий «облачный» силуэт с широкими скруглёнными подлокотниками и спинкой с вертикальной стёжкой-каналами. Молочное букле с бежевым кантом и дубовые ножки-бруски с латунной вставкой. Это базовая модель коллекции: спокойная, тактильная, хорошо читается и в интерьере, и в каталоге. В 3D-просмотре можно запустить анимацию механизма: «Раскладывание», «Складывание».",
+      "price": 124990,
+      "preview": "sofa_01_lumen/preview.jpg",
+      "model": {
+        "path": "sofa_01_lumen/model.glb",
+        "lite": "sofa_01_lumen/model_lite.glb",
+        "format": "GLB",
+        "bytes": 6467704,
+        "triangles": 247404,
+        "textures": 3
+      },
+      "animations": [
+        "Раскладывание",
+        "Складывание"
+      ],
+      "dimensionsCm": [
+        240,
+        105,
+        85
+      ],
+      "transformedDimensionsCm": [
+        240,
+        147,
+        67
+      ],
+      "transformedLabel": "Полностью разложенное положение",
+      "material": "Ткань",
+      "materialDetails": "Букле молочное с бежевым кантом, ножки — натуральный дуб с латунной вставкой",
+      "color": "Молочный",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-SF-001",
+      "inStock": true,
+      "popularity": 99,
+      "addedAtEpochDay": 20401,
+      "isPopular": true,
+      "features": [
+        "Механизм «еврокнижка»",
+        "Спальное место",
+        "Букле"
+      ]
+    },
+    {
+      "id": "sofa_02_dune",
+      "code": "Sofa_02",
+      "name": "Диван «Dune»",
+      "type": "Диван с выкатным механизмом и подъёмной платформой",
+      "category": "SOFAS",
+      "shortDescription": "Низкий диван с выкатным механизмом в карамельном велюре",
+      "description": "Низкий графичный диван в карамельном велюре со строгими тонкими подлокотниками, накладками из тёмного ореха и тремя спинными подушками. Тонкие боковины и широкое сиденье дают современный, «архитектурный» силуэт, а мягкий отлив велюра добавляет теплоты. В 3D-просмотре можно запустить анимацию механизма: «Раскладывание», «Складывание».",
+      "price": 149990,
+      "preview": "sofa_02_dune/preview.jpg",
+      "model": {
+        "path": "sofa_02_dune/model.glb",
+        "lite": "sofa_02_dune/model_lite.glb",
+        "format": "GLB",
+        "bytes": 6564664,
+        "triangles": 267152,
+        "textures": 4
+      },
+      "animations": [
+        "Раскладывание",
+        "Складывание"
+      ],
+      "dimensionsCm": [
+        220,
+        100,
+        85
+      ],
+      "transformedDimensionsCm": [
+        220,
+        184,
+        85
+      ],
+      "transformedLabel": "Полностью разложенное положение",
+      "material": "Велюр",
+      "materialDetails": "Велюр карамельный и песочный, накладки из тёмного ореха, латунные детали",
+      "color": "Карамельный",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-SF-002",
+      "inStock": true,
+      "popularity": 93,
+      "addedAtEpochDay": 20402,
+      "isPopular": true,
+      "features": [
+        "Выкатной механизм",
+        "Подъёмная платформа",
+        "Велюр"
+      ]
+    },
+    {
+      "id": "sofa_03_clack",
+      "code": "Sofa_03",
+      "name": "Диван «Clack»",
+      "type": "Диван-кровать с механизмом клик-кляк",
+      "category": "SOFAS",
+      "shortDescription": "Компактный диван-кровать клик-кляк без подлокотников",
+      "description": "Компактный диван без подлокотников: два матраса с ромбовидной каретной стяжкой на открытой раме из тёмного ореха. Высокие конические ножки с латунными наконечниками и валики с латунными пуговицами отсылают к мебели середины XX века, песочный велюр делает модель мягче. В 3D-просмотре можно запустить анимацию механизма: «Раскладывание», «Складывание».",
+      "price": 89990,
+      "preview": "sofa_03_clack/preview.jpg",
+      "model": {
+        "path": "sofa_03_clack/model.glb",
+        "lite": "sofa_03_clack/model_lite.glb",
+        "format": "GLB",
+        "bytes": 6655128,
+        "triangles": 266564,
+        "textures": 5
+      },
+      "animations": [
+        "Раскладывание",
+        "Складывание"
+      ],
+      "dimensionsCm": [
+        195,
+        100,
+        90
+      ],
+      "transformedDimensionsCm": [
+        191,
+        142,
+        62
+      ],
+      "transformedLabel": "Полностью разложенное положение",
+      "material": "Велюр",
+      "materialDetails": "Велюр песочный, каретная стяжка, рама и ножки — тёмный орех, латунные наконечники",
+      "color": "Песочный",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-SF-003",
+      "inStock": true,
+      "popularity": 88,
+      "addedAtEpochDay": 20403,
+      "isPopular": false,
+      "features": [
+        "Механизм «клик-кляк»",
+        "Каретная стяжка",
+        "Компактный"
+      ]
+    },
+    {
+      "id": "sofa_04_mira",
+      "code": "Sofa_04",
+      "name": "Диван «Mira»",
+      "type": "Диван-кровать с механизмом «тик-так» (пантограф)",
+      "category": "SOFAS",
+      "shortDescription": "Скандинавский диван-кровать «тик-так» на дубовой раме",
+      "description": "Диван в духе скандинавского модернизма: открытая дубовая рама подлокотников с видимыми шкантами, кремовый лён и спинные подушки с горизонтальными каналами. Сиденье на высоких конических ножках зрительно «парит», а механизм «тик-так» не царапает пол: сиденье шагает по дуге. В 3D-просмотре можно запустить анимацию механизма: «Раскладывание», «Складывание».",
+      "price": 134990,
+      "preview": "sofa_04_mira/preview.jpg",
+      "model": {
+        "path": "sofa_04_mira/model.glb",
+        "lite": "sofa_04_mira/model_lite.glb",
+        "format": "GLB",
+        "bytes": 7364508,
+        "triangles": 282524,
+        "textures": 7
+      },
+      "animations": [
+        "Раскладывание",
+        "Складывание"
+      ],
+      "dimensionsCm": [
+        230,
+        105,
+        85
+      ],
+      "transformedDimensionsCm": [
+        230,
+        148,
+        66
+      ],
+      "transformedLabel": "Полностью разложенное положение",
+      "material": "Ткань",
+      "materialDetails": "Рогожка/лён кремовый, открытая рама из натурального дуба, кожаные детали",
+      "color": "Кремовый",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-SF-004",
+      "inStock": true,
+      "popularity": 90,
+      "addedAtEpochDay": 20404,
+      "isPopular": true,
+      "features": [
+        "Механизм «тик-так»",
+        "Не царапает пол",
+        "Массив дуба"
+      ]
+    },
+    {
+      "id": "sofa_05_nube",
+      "code": "Sofa_05",
+      "name": "Диван «Nube»",
+      "type": "Диван-кровать с механизмом «пума»",
+      "category": "SOFAS",
+      "shortDescription": "Глубокий «облачный» диван с механизмом «пума»",
+      "description": "«Облачный» диван: очень мягкие округлые подлокотники, глубокое сиденье и толстые спинные подушки в кремовом букле. Утопленный чёрный цоколь создаёт эффект парения. Внутри скрыт механизм «пума»: сиденье шагает вперёд, а из основания поднимается дополнительный блок. В 3D-просмотре можно запустить анимацию механизма: «Раскладывание», «Складывание».",
+      "price": 159990,
+      "preview": "sofa_05_nube/preview.jpg",
+      "model": {
+        "path": "sofa_05_nube/model.glb",
+        "lite": "sofa_05_nube/model_lite.glb",
+        "format": "GLB",
+        "bytes": 7184836,
+        "triangles": 273524,
+        "textures": 4
+      },
+      "animations": [
+        "Раскладывание",
+        "Складывание"
+      ],
+      "dimensionsCm": [
+        230,
+        110,
+        95
+      ],
+      "transformedDimensionsCm": [
+        230,
+        158,
+        94
+      ],
+      "transformedLabel": "Полностью разложенное положение",
+      "material": "Ткань",
+      "materialDetails": "Букле кремовое крупной петли, утопленный цоколь — сталь с чёрным покрытием",
+      "color": "Кремовый",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-SF-005",
+      "inStock": true,
+      "popularity": 95,
+      "addedAtEpochDay": 20405,
+      "isPopular": true,
+      "features": [
+        "Механизм «пума»",
+        "Глубокое сиденье",
+        "Букле"
+      ]
+    },
+    {
+      "id": "armchair_01_orb",
+      "code": "Armchair_01",
+      "name": "Кресло «Orb»",
+      "type": "Поворотное кресло-бочонок",
+      "category": "ARMCHAIRS",
+      "shortDescription": "Поворотное кресло-бочонок в молочном букле",
+      "description": "Кресло-«кокон» с бочкообразной спинкой, которая плавно понижается к подлокотникам. Круглое мягкое сиденье в молочном букле стоит на латунной поворотной опоре. Модель задаёт в коллекции тему скруглений и букле.",
+      "price": 54990,
+      "preview": "armchair_01_orb/preview.jpg",
+      "model": {
+        "path": "armchair_01_orb/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 2265332,
+        "triangles": 64236,
+        "textures": 3
+      },
+      "animations": [],
+      "dimensionsCm": [
+        90,
+        90,
+        74
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Ткань",
+      "materialDetails": "Букле молочное и бежевое, поворотная опора — брашированная латунь",
+      "color": "Молочный",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-AC-006",
+      "inStock": true,
+      "popularity": 86,
+      "addedAtEpochDay": 20406,
+      "isPopular": true,
+      "features": [
+        "Поворотная опора",
+        "Букле"
+      ]
+    },
+    {
+      "id": "armchair_02_sled",
+      "code": "Armchair_02",
+      "name": "Кресло «Sled»",
+      "type": "Лаунж-кресло на гнутой раме-полозьях",
+      "category": "ARMCHAIRS",
+      "shortDescription": "Лаунж-кресло на гнутых ореховых полозьях",
+      "description": "Лёгкое лаунж-кресло: две замкнутые петли гнутого ореха работают одновременно как ножки, полозья и подлокотники. Кожаные подушки «коньяк» с горизонтальной стёжкой лежат на ореховых щитах. Графичный силуэт сбоку и тёплые материалы.",
+      "price": 74990,
+      "preview": "armchair_02_sled/preview.jpg",
+      "model": {
+        "path": "armchair_02_sled/model.glb",
+        "lite": "armchair_02_sled/model_lite.glb",
+        "format": "GLB",
+        "bytes": 3353392,
+        "triangles": 126472,
+        "textures": 5
+      },
+      "animations": [],
+      "dimensionsCm": [
+        78,
+        80,
+        90
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Кожа",
+      "materialDetails": "Кожа «коньяк» со стёжкой, рама — гнутый тёмный орех",
+      "color": "Коньяк",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-AC-007",
+      "inStock": true,
+      "popularity": 79,
+      "addedAtEpochDay": 20407,
+      "isPopular": false,
+      "features": [
+        "Натуральная кожа",
+        "Гнутый орех"
+      ]
+    },
+    {
+      "id": "armchair_03_cocoon",
+      "code": "Armchair_03",
+      "name": "Кресло «Cocoon»",
+      "type": "Кресло с «ушами» (wingback)",
+      "category": "ARMCHAIRS",
+      "shortDescription": "Современное каминное кресло с «ушами»",
+      "description": "Современное переосмысление каминного кресла: цельная скульптурная оболочка спинки плавно переходит в «уши» и подлокотники. Графитовый велюр — самый тёмный акцент коллекции, кремовые кант, пуговицы и поясничная подушка связывают его с остальными предметами.",
+      "price": 69990,
+      "preview": "armchair_03_cocoon/preview.jpg",
+      "model": {
+        "path": "armchair_03_cocoon/model.glb",
+        "lite": "armchair_03_cocoon/model_lite.glb",
+        "format": "GLB",
+        "bytes": 3218224,
+        "triangles": 127968,
+        "textures": 3
+      },
+      "animations": [],
+      "dimensionsCm": [
+        90,
+        85,
+        107
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Велюр",
+      "materialDetails": "Велюр графитовый и кремовый кант, ножки — тёмный орех",
+      "color": "Графит",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-AC-008",
+      "inStock": true,
+      "popularity": 82,
+      "addedAtEpochDay": 20408,
+      "isPopular": false,
+      "features": [
+        "Высокая спинка",
+        "Поясничная подушка"
+      ]
+    },
+    {
+      "id": "armchair_04_frame",
+      "code": "Armchair_04",
+      "name": "Кресло «Frame»",
+      "type": "Кресло на дубовой раме с ремённым основанием",
+      "category": "ARMCHAIRS",
+      "shortDescription": "Скандинавское кресло на дубовой раме с ремнями",
+      "description": "Скандинавское кресло-«рама»: открытый каркас из массива дуба, широкие плоские подлокотники и кожаные ремни, на которых лежат съёмные подушки из молочного льна. Конструкция полностью читается, и каждое соединение видно.",
+      "price": 59990,
+      "preview": "armchair_04_frame/preview.jpg",
+      "model": {
+        "path": "armchair_04_frame/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 2285556,
+        "triangles": 75888,
+        "textures": 7
+      },
+      "animations": [],
+      "dimensionsCm": [
+        75,
+        80,
+        93
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Массив дерева",
+      "materialDetails": "Каркас — массив дуба, кожаные ремни, съёмные подушки из молочного льна",
+      "color": "Натуральный дуб",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-AC-009",
+      "inStock": false,
+      "popularity": 77,
+      "addedAtEpochDay": 20409,
+      "isPopular": false,
+      "features": [
+        "Массив дуба",
+        "Съёмные подушки"
+      ]
+    },
+    {
+      "id": "armchair_05_slouch",
+      "code": "Armchair_05",
+      "name": "Кресло «Slouch»",
+      "type": "Лаунж-кресло на цельногнутой трубчатой раме",
+      "category": "ARMCHAIRS",
+      "shortDescription": "Низкое лаунж-кресло на трубчатой раме",
+      "description": "Расслабленное низкое кресло: одна непрерывная стальная труба цвета графит образует полозья, сиденье и спинку. На трубах натянуты кожаные гамаки, на них лежат пухлые подушки из бежевого букле. Контраст строгой графики и мягкого объёма.",
+      "price": 49990,
+      "preview": "armchair_05_slouch/preview.jpg",
+      "model": {
+        "path": "armchair_05_slouch/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 2269684,
+        "triangles": 78448,
+        "textures": 3
+      },
+      "animations": [],
+      "dimensionsCm": [
+        75,
+        75,
+        85
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Ткань",
+      "materialDetails": "Букле бежевое на кожаных гамаках, рама — сталь графит",
+      "color": "Бежевый",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-AC-010",
+      "inStock": true,
+      "popularity": 74,
+      "addedAtEpochDay": 20410,
+      "isPopular": false,
+      "features": [
+        "Стальная рама",
+        "Букле"
+      ]
+    },
+    {
+      "id": "table_01_ellipse",
+      "code": "Table_01",
+      "name": "Стол «Ellipse»",
+      "type": "Обеденный стол",
+      "category": "TABLES",
+      "shortDescription": "Обеденный стол-суперэллипс на 6–8 персон",
+      "description": "Обеденный стол на 6–8 персон со столешницей-суперэллипсом: мягче прямоугольника, собраннее овала. Два точёных дубовых пьедестала с латунными кольцами оставляют свободное место для ног со всех сторон.",
+      "price": 99990,
+      "preview": "table_01_ellipse/preview.jpg",
+      "model": {
+        "path": "table_01_ellipse/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1138420,
+        "triangles": 19248,
+        "textures": 4
+      },
+      "animations": [],
+      "dimensionsCm": [
+        200,
+        100,
+        76
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Массив дерева",
+      "materialDetails": "Столешница и пьедесталы — натуральный дуб, латунные кольца",
+      "color": "Натуральный дуб",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-TB-011",
+      "inStock": true,
+      "popularity": 91,
+      "addedAtEpochDay": 20411,
+      "isPopular": true,
+      "features": [
+        "На 6–8 персон",
+        "Два пьедестала"
+      ]
+    },
+    {
+      "id": "table_02_pebble",
+      "code": "Table_02",
+      "name": "Журнальный столик «Pebble»",
+      "type": "Журнальный столик",
+      "category": "TABLES",
+      "shortDescription": "Журнальный столик-«галька» из травертина",
+      "description": "Журнальный столик-скульптура: асимметричная травертиновая «галька» лежит на рифлёном барабане из тёмного ореха. Утопленный цоколь даёт эффект парения, латунный поясок перекликается с фурнитурой коллекции.",
+      "price": 44990,
+      "preview": "table_02_pebble/preview.jpg",
+      "model": {
+        "path": "table_02_pebble/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 786672,
+        "triangles": 10776,
+        "textures": 4
+      },
+      "animations": [],
+      "dimensionsCm": [
+        120,
+        76,
+        38
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Камень",
+      "materialDetails": "Столешница — травертин, рифлёный барабан из тёмного ореха, латунный поясок",
+      "color": "Травертин",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-TB-012",
+      "inStock": true,
+      "popularity": 84,
+      "addedAtEpochDay": 20412,
+      "isPopular": false,
+      "features": [
+        "Травертин",
+        "Рифлёное основание"
+      ]
+    },
+    {
+      "id": "table_03_atelier",
+      "code": "Table_03",
+      "name": "Письменный стол «Atelier»",
+      "type": "Письменный стол с подвесной тумбой",
+      "category": "TABLES",
+      "shortDescription": "Письменный стол с подвесной тумбой на два ящика",
+      "description": "Компактный письменный стол для домашнего кабинета: ореховая столешница на светлом дубовом подстолье с тонкими сужающимися ножками, подвесная тумба на два ящика с кожаными язычками, кожаный бювар и латунный кабель-канал.",
+      "price": 52990,
+      "preview": "table_03_atelier/preview.jpg",
+      "model": {
+        "path": "table_03_atelier/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 831344,
+        "triangles": 9080,
+        "textures": 7
+      },
+      "animations": [],
+      "dimensionsCm": [
+        140,
+        70,
+        76
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Массив дерева",
+      "materialDetails": "Столешница — орех, подстолье — светлый дуб, кожаный бювар, латунный кабель-канал",
+      "color": "Орех и дуб",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-TB-013",
+      "inStock": true,
+      "popularity": 80,
+      "addedAtEpochDay": 20413,
+      "isPopular": false,
+      "features": [
+        "Подвесная тумба",
+        "Кабель-канал"
+      ]
+    },
+    {
+      "id": "table_04_arc",
+      "code": "Table_04",
+      "name": "Консоль «Arc»",
+      "type": "Современный дизайнерский стол-консоль",
+      "category": "TABLES",
+      "shortDescription": "Дизайнерская консоль на арочных дубовых опорах",
+      "description": "Архитектурная консоль: две арочные опоры из массива дуба с латунной инкрустацией по контуру арки держат тонкую мраморную плиту. Внизу парит дубовая полка на латунных планках. Это самый «выставочный» стол коллекции.",
+      "price": 84990,
+      "preview": "table_04_arc/preview.jpg",
+      "model": {
+        "path": "table_04_arc/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 827332,
+        "triangles": 15308,
+        "textures": 5
+      },
+      "animations": [],
+      "dimensionsCm": [
+        160,
+        40,
+        77
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Массив дерева",
+      "materialDetails": "Арочные опоры из массива дуба с латунной инкрустацией, столешница — светлый мрамор",
+      "color": "Дуб и мрамор",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-TB-014",
+      "inStock": false,
+      "popularity": 72,
+      "addedAtEpochDay": 20414,
+      "isPopular": false,
+      "features": [
+        "Мрамор",
+        "Латунная инкрустация"
+      ]
+    },
+    {
+      "id": "table_05_lift",
+      "code": "Table_05",
+      "name": "Журнальный стол «Lift»",
+      "type": "Стол с функциональными элементами: подъёмная столешница и ниша для хранения",
+      "category": "TABLES",
+      "shortDescription": "Журнальный стол-трансформер с подъёмной столешницей",
+      "description": "Журнальный стол-трансформер: ореховая столешница на четырёх параллелограммных рычагах поднимается на 200 мм и выдвигается к сидящему на 170 мм. Получается рабочая или обеденная поверхность у дивана, а под ней открывается ниша для пледов и журналов. В 3D-просмотре можно запустить анимацию механизма: «Подъём столешницы».",
+      "price": 39990,
+      "preview": "table_05_lift/preview.jpg",
+      "model": {
+        "path": "table_05_lift/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1081940,
+        "triangles": 23280,
+        "textures": 5
+      },
+      "animations": [
+        "Подъём столешницы"
+      ],
+      "dimensionsCm": [
+        110,
+        90,
+        65
+      ],
+      "transformedDimensionsCm": [
+        110,
+        78,
+        68
+      ],
+      "transformedLabel": "Столешница поднята",
+      "material": "МДФ и шпон",
+      "materialDetails": "Столешница — орех, подъёмные рычаги — сталь с чёрным покрытием, ниша для хранения",
+      "color": "Орех",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-TB-015",
+      "inStock": true,
+      "popularity": 89,
+      "addedAtEpochDay": 20415,
+      "isPopular": true,
+      "features": [
+        "Подъёмная столешница",
+        "Ниша для хранения"
+      ]
+    },
+    {
+      "id": "dresser_01_line",
+      "code": "Dresser_01",
+      "name": "Комод «Line»",
+      "type": "Комод на шесть ящиков (2×3)",
+      "category": "DRESSERS",
+      "shortDescription": "Комод на шесть ящиков без ручек",
+      "description": "Строгий комод из тёмного ореха на тонких конических ножках с латунными башмачками. Ручек нет: верхнюю кромку каждого фасада заменяет светлый дубовый профиль-«губа». Он складывается в графичные горизонтальные линии, отсюда и название. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 64990,
+      "preview": "dresser_01_line/preview.jpg",
+      "model": {
+        "path": "dresser_01_line/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1168212,
+        "triangles": 16652,
+        "textures": 3
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        122,
+        62,
+        81
+      ],
+      "transformedDimensionsCm": [
+        122,
+        81,
+        80
+      ],
+      "transformedLabel": "Все ящики открыты",
+      "material": "Шпон",
+      "materialDetails": "Корпус — тёмный орех, профили-ручки из светлого дуба, латунные башмачки ножек",
+      "color": "Тёмный орех",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-DR-016",
+      "inStock": true,
+      "popularity": 83,
+      "addedAtEpochDay": 20416,
+      "isPopular": false,
+      "features": [
+        "6 ящиков",
+        "Без ручек"
+      ]
+    },
+    {
+      "id": "dresser_02_flute",
+      "code": "Dresser_02",
+      "name": "Комод «Flute»",
+      "type": "Комод с рифлёными фасадами: 2 дверцы и 3 ящика",
+      "category": "DRESSERS",
+      "shortDescription": "Комод-буфет с рифлёными фасадами",
+      "description": "Комод-буфет в кремовой матовой эмали с вертикальным рифлением: свет «перетекает» по каннелюрам. Латунные кнопки, травертиновая столешница и ореховый цоколь собирают тёплую палитру коллекции. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 78990,
+      "preview": "dresser_02_flute/preview.jpg",
+      "model": {
+        "path": "dresser_02_flute/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1117256,
+        "triangles": 28720,
+        "textures": 4
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        142,
+        80,
+        78
+      ],
+      "transformedDimensionsCm": [
+        154,
+        88,
+        78
+      ],
+      "transformedLabel": "Ящики и дверцы открыты",
+      "material": "МДФ",
+      "materialDetails": "Матовая кремовая эмаль с рифлением, столешница — травертин, цоколь — орех",
+      "color": "Кремовый",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-DR-017",
+      "inStock": true,
+      "popularity": 87,
+      "addedAtEpochDay": 20417,
+      "isPopular": true,
+      "features": [
+        "2 дверцы и 3 ящика",
+        "Травертин"
+      ]
+    },
+    {
+      "id": "dresser_03_curve",
+      "code": "Dresser_03",
+      "name": "Комод «Curve»",
+      "type": "Высокий комод на пять ящиков",
+      "category": "DRESSERS",
+      "shortDescription": "Высокий комод на пять ящиков",
+      "description": "Вертикальный комод из светлого дуба с мягким «капсульным» силуэтом: скруглённые колонны по углам, столешница и цоколь со скруглёнными углами. Ручки — кожаные язычки на латунных заклёпках, как у хорошей сумки. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 58990,
+      "preview": "dresser_03_curve/preview.jpg",
+      "model": {
+        "path": "dresser_03_curve/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1176892,
+        "triangles": 19828,
+        "textures": 4
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        87,
+        75,
+        123
+      ],
+      "transformedDimensionsCm": [
+        87,
+        76,
+        122
+      ],
+      "transformedLabel": "Все ящики открыты",
+      "material": "Массив дерева",
+      "materialDetails": "Светлый дуб, скруглённые колонны, кожаные ручки-язычки на латунных заклёпках",
+      "color": "Натуральный дуб",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-DR-018",
+      "inStock": true,
+      "popularity": 78,
+      "addedAtEpochDay": 20418,
+      "isPopular": false,
+      "features": [
+        "5 ящиков",
+        "Кожаные ручки"
+      ]
+    },
+    {
+      "id": "dresser_04_rattan",
+      "code": "Dresser_04",
+      "name": "Комод «Rattan»",
+      "type": "Комод с дверцами из венской сетки и тремя ящиками",
+      "category": "DRESSERS",
+      "shortDescription": "Комод с дверцами из венской сетки",
+      "description": "Светлый дубовый комод с рамочными дверцами, в которые вставлена венская сетка из ротанга, на тонких чёрных металлических ножках. Сочетание плетения, натурального дерева и латунных колец добавляет коллекции курортной лёгкости. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 82990,
+      "preview": "dresser_04_rattan/preview.jpg",
+      "model": {
+        "path": "dresser_04_rattan/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 5163808,
+        "triangles": 23364,
+        "textures": 3
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        152,
+        80,
+        81
+      ],
+      "transformedDimensionsCm": [
+        165,
+        92,
+        81
+      ],
+      "transformedLabel": "Ящики и дверцы открыты",
+      "material": "Массив дерева",
+      "materialDetails": "Светлый дуб, вставки из ротанга, ножки — сталь с чёрным покрытием",
+      "color": "Натуральный дуб",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-DR-019",
+      "inStock": true,
+      "popularity": 85,
+      "addedAtEpochDay": 20419,
+      "isPopular": false,
+      "features": [
+        "Венская сетка",
+        "2 дверцы и 3 ящика"
+      ]
+    },
+    {
+      "id": "dresser_05_stack",
+      "code": "Dresser_05",
+      "name": "Комод «Stack»",
+      "type": "Широкий комод на восемь ящиков (4×2)",
+      "category": "DRESSERS",
+      "shortDescription": "Широкий комод на восемь ящиков",
+      "description": "Широкий низкий комод для гостиной или спальни: ореховый «пенал» корпуса обрамляет восемь накладных фасадов в кремовой эмали с латунными скобами. Графитовый цоколь утоплен и создаёт тень, поэтому массивный предмет выглядит лёгким. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 89990,
+      "preview": "dresser_05_stack/preview.jpg",
+      "model": {
+        "path": "dresser_05_stack/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1254016,
+        "triangles": 21480,
+        "textures": 3
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        180,
+        85,
+        75
+      ],
+      "transformedDimensionsCm": [
+        180,
+        90,
+        75
+      ],
+      "transformedLabel": "Все ящики открыты",
+      "material": "Шпон",
+      "materialDetails": "Корпус — тёмный орех, фасады — кремовая эмаль, латунные скобы, графитовый цоколь",
+      "color": "Орех и крем",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-DR-020",
+      "inStock": true,
+      "popularity": 81,
+      "addedAtEpochDay": 20420,
+      "isPopular": false,
+      "features": [
+        "8 ящиков",
+        "Латунные скобы"
+      ]
+    },
+    {
+      "id": "wardrobe_01_duo",
+      "code": "Wardrobe_01",
+      "name": "Шкаф «Duo»",
+      "type": "Двухдверный платяной шкаф",
+      "category": "WARDROBES",
+      "shortDescription": "Двухдверный платяной шкаф из дуба",
+      "description": "Классический двухдверный шкаф из натурального дуба: тихий, честный предмет с длинными вертикальными ручками из графитовой стали. Карниз-крышка со свесом и утопленный цоколь дают архитектурную завершённость. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 104990,
+      "preview": "wardrobe_01_duo/preview.jpg",
+      "model": {
+        "path": "wardrobe_01_duo/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 3040008,
+        "triangles": 97968,
+        "textures": 8
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        102,
+        130,
+        213
+      ],
+      "transformedDimensionsCm": [
+        117,
+        107,
+        213
+      ],
+      "transformedLabel": "Двери открыты",
+      "material": "Массив дерева",
+      "materialDetails": "Натуральный дуб, ручки — сталь графит, карниз со свесом",
+      "color": "Натуральный дуб",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-WR-021",
+      "inStock": true,
+      "popularity": 80,
+      "addedAtEpochDay": 20421,
+      "isPopular": false,
+      "features": [
+        "2 двери",
+        "Штанга для одежды"
+      ]
+    },
+    {
+      "id": "wardrobe_02_trio",
+      "code": "Wardrobe_02",
+      "name": "Шкаф «Trio»",
+      "type": "Трёхдверный шкаф с филёнчатыми фасадами",
+      "category": "WARDROBES",
+      "shortDescription": "Трёхдверный шкаф с филёнками на ножках",
+      "description": "Светлый трёхдверный шкаф в кремовой эмали с мягкими филёнками на конических ореховых ножках. Латунные скобы и шкаф «на ножках» отсылают к спальням середины века, а широкая двойная секция со штангой делает его практичным. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 129990,
+      "preview": "wardrobe_02_trio/preview.jpg",
+      "model": {
+        "path": "wardrobe_02_trio/model.glb",
+        "lite": "wardrobe_02_trio/model_lite.glb",
+        "format": "GLB",
+        "bytes": 4417240,
+        "triangles": 160552,
+        "textures": 10
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        152,
+        140,
+        222
+      ],
+      "transformedDimensionsCm": [
+        167,
+        108,
+        220
+      ],
+      "transformedLabel": "Двери открыты",
+      "material": "МДФ",
+      "materialDetails": "Кремовая матовая эмаль, конические ножки из ореха, латунные скобы",
+      "color": "Кремовый",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-WR-022",
+      "inStock": true,
+      "popularity": 84,
+      "addedAtEpochDay": 20422,
+      "isPopular": false,
+      "features": [
+        "3 двери",
+        "Двойная секция со штангой"
+      ]
+    },
+    {
+      "id": "wardrobe_03_reflect",
+      "code": "Wardrobe_03",
+      "name": "Шкаф «Reflect»",
+      "type": "Шкаф с зеркальными фасадами",
+      "category": "WARDROBES",
+      "shortDescription": "Шкаф с зеркальными фасадами и подсветкой",
+      "description": "Двухдверный шкаф с тонированными зеркалами «бронза» в тонкой ореховой рамке: зрительно расширяет пространство спальни и тепло отражает интерьер. Ручки-«рёбра» из ореха. Внутри тёплая LED-подсветка под верхней полкой. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 139990,
+      "preview": "wardrobe_03_reflect/preview.jpg",
+      "model": {
+        "path": "wardrobe_03_reflect/model.glb",
+        "lite": "wardrobe_03_reflect/model_lite.glb",
+        "format": "GLB",
+        "bytes": 3251176,
+        "triangles": 110520,
+        "textures": 10
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        120,
+        130,
+        218
+      ],
+      "transformedDimensionsCm": [
+        141,
+        117,
+        218
+      ],
+      "transformedLabel": "Двери открыты",
+      "material": "Зеркало",
+      "materialDetails": "Тонированное зеркало «бронза» в ореховой рамке, LED-подсветка 2700K",
+      "color": "Бронза",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-WR-023",
+      "inStock": true,
+      "popularity": 86,
+      "addedAtEpochDay": 20423,
+      "isPopular": true,
+      "features": [
+        "Зеркальные двери",
+        "LED-подсветка"
+      ]
+    },
+    {
+      "id": "wardrobe_04_atelier",
+      "code": "Wardrobe_04",
+      "name": "Шкаф «Atelier»",
+      "type": "Шкаф с распашными дверями, внутренними полками и открытым стеллажом",
+      "category": "WARDROBES",
+      "shortDescription": "Шкаф-«ателье» с открытым стеллажом",
+      "description": "Графитовый шкаф-«ателье»: двухдверная секция для одежды и открытый стеллаж с дубовыми полками для книг и керамики. Тёмный корпус, светлый дуб и длинные дубовые ручки-рёбра. Самый функциональный шкаф коллекции. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 149990,
+      "preview": "wardrobe_04_atelier/preview.jpg",
+      "model": {
+        "path": "wardrobe_04_atelier/model.glb",
+        "lite": "wardrobe_04_atelier/model_lite.glb",
+        "format": "GLB",
+        "bytes": 3499912,
+        "triangles": 116276,
+        "textures": 10
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        160,
+        130,
+        216
+      ],
+      "transformedDimensionsCm": [
+        171,
+        116,
+        216
+      ],
+      "transformedLabel": "Двери и внутренние ящики открыты",
+      "material": "МДФ",
+      "materialDetails": "Графитовая матовая эмаль, дубовые полки и ручки-рёбра, внутренние ящики",
+      "color": "Графит",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-WR-024",
+      "inStock": false,
+      "popularity": 79,
+      "addedAtEpochDay": 20424,
+      "isPopular": false,
+      "features": [
+        "Открытый стеллаж",
+        "Внутренние ящики"
+      ]
+    },
+    {
+      "id": "wardrobe_05_combo",
+      "code": "Wardrobe_05",
+      "name": "Шкаф «Combo»",
+      "type": "Четырёхдверный шкаф с комбинированными фасадами и витриной",
+      "category": "WARDROBES",
+      "shortDescription": "Четырёхдверный шкаф с витриной из рифлёного стекла",
+      "description": "Флагманский шкаф коллекции с комбинированными фасадами: ореховые двери по краям, кремовая дверь справа и две центральные двери из рифлёного стекла в ореховой рамке. За стеклом подсвеченная витрина со стеклянными полками. Шкаф объединяет все материалы коллекции. В 3D-просмотре можно запустить анимацию механизма: «Открыть и закрыть».",
+      "price": 189990,
+      "preview": "wardrobe_05_combo/preview.jpg",
+      "model": {
+        "path": "wardrobe_05_combo/model.glb",
+        "lite": "wardrobe_05_combo/model_lite.glb",
+        "format": "GLB",
+        "bytes": 3420236,
+        "triangles": 110156,
+        "textures": 11
+      },
+      "animations": [
+        "Открыть и закрыть"
+      ],
+      "dimensionsCm": [
+        200,
+        130,
+        220
+      ],
+      "transformedDimensionsCm": [
+        217,
+        107,
+        220
+      ],
+      "transformedLabel": "Двери открыты",
+      "material": "Шпон",
+      "materialDetails": "Орех, кремовая эмаль, рифлёное стекло, подсвеченная витрина со стеклянными полками",
+      "color": "Орех, крем, стекло",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-WR-025",
+      "inStock": true,
+      "popularity": 88,
+      "addedAtEpochDay": 20425,
+      "isPopular": false,
+      "features": [
+        "4 двери",
+        "Витрина с подсветкой",
+        "Внутренние ящики"
+      ]
+    },
+    {
+      "id": "chair_01_arc",
+      "code": "Chair_01",
+      "name": "Стул «Arc»",
+      "type": "Обеденный стул из массива дуба",
+      "category": "CHAIRS",
+      "shortDescription": "Обеденный стул из дуба с плетёным сиденьем",
+      "description": "Лёгкий обеденный стул: точёные дубовые ножки, спинка-дуга (гнутый сегмент окружности) на двух наклонных стойках, сиденье из плетёного бумажного шнура и тонкая льняная подушка. Стул парный к столу «Ellipse».",
+      "price": 18990,
+      "preview": "chair_01_arc/preview.jpg",
+      "model": {
+        "path": "chair_01_arc/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 940132,
+        "triangles": 31104,
+        "textures": 6
+      },
+      "animations": [],
+      "dimensionsCm": [
+        62,
+        62,
+        78
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Массив дерева",
+      "materialDetails": "Массив дуба, сиденье из бумажного шнура, льняная подушка",
+      "color": "Натуральный дуб",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-CH-026",
+      "inStock": true,
+      "popularity": 87,
+      "addedAtEpochDay": 20426,
+      "isPopular": true,
+      "features": [
+        "Массив дуба",
+        "Плетёное сиденье"
+      ]
+    },
+    {
+      "id": "chair_02_cantilever",
+      "code": "Chair_02",
+      "name": "Стул «Cantilever»",
+      "type": "Консольный стул на гнутой трубе",
+      "category": "CHAIRS",
+      "shortDescription": "Консольный стул на гнутой стальной трубе",
+      "description": "Классическая консольная схема в мягкой интерпретации: одна чёрная стальная труба без задних ножек пружинит под сидящим, на ней лежат подушки из молочного букле с коньячным кантом. Самый графичный стул коллекции.",
+      "price": 21990,
+      "preview": "chair_02_cantilever/preview.jpg",
+      "model": {
+        "path": "chair_02_cantilever/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1597560,
+        "triangles": 60904,
+        "textures": 3
+      },
+      "animations": [],
+      "dimensionsCm": [
+        48,
+        62,
+        82
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Металл",
+      "materialDetails": "Сталь с чёрным покрытием, подушки из молочного букле с коньячным кантом",
+      "color": "Молочный",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-CH-027",
+      "inStock": true,
+      "popularity": 76,
+      "addedAtEpochDay": 20427,
+      "isPopular": false,
+      "features": [
+        "Консольная рама",
+        "Букле"
+      ]
+    },
+    {
+      "id": "chair_03_shell",
+      "code": "Chair_03",
+      "name": "Стул «Shell»",
+      "type": "Стул с формованной оболочкой",
+      "category": "CHAIRS",
+      "shortDescription": "Стул с формованной ореховой оболочкой",
+      "description": "Стул с цельной формованной оболочкой из ореховой фанеры: сиденье и спинка одной поверхностью, чаша сиденья приподнята по краям, спинка обнимает спину. Тонкие стальные ножки разведены в стороны, латунные наконечники, кожаная накладка.",
+      "price": 16990,
+      "preview": "chair_03_shell/preview.jpg",
+      "model": {
+        "path": "chair_03_shell/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 1424440,
+        "triangles": 57772,
+        "textures": 2
+      },
+      "animations": [],
+      "dimensionsCm": [
+        52,
+        55,
+        84
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Фанера",
+      "materialDetails": "Формованная ореховая фанера, стальные ножки с латунными наконечниками",
+      "color": "Орех",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-CH-028",
+      "inStock": true,
+      "popularity": 83,
+      "addedAtEpochDay": 20428,
+      "isPopular": false,
+      "features": [
+        "Цельная оболочка",
+        "Кожаная накладка"
+      ]
+    },
+    {
+      "id": "chair_04_velour",
+      "code": "Chair_04",
+      "name": "Стул «Velour»",
+      "type": "Мягкий обеденный стул",
+      "category": "CHAIRS",
+      "shortDescription": "Мягкий обеденный стул в карамельном велюре",
+      "description": "Полностью мягкий обеденный стул в карамельном велюре (как диван «Dune»): объёмное сиденье с кантом, спинка с вертикальными каналами в рамке из ореховых стоек и верхней перекладины. Тонкие ножки с латунными колпачками делают его лёгким.",
+      "price": 23990,
+      "preview": "chair_04_velour/preview.jpg",
+      "model": {
+        "path": "chair_04_velour/model.glb",
+        "lite": "chair_04_velour/model_lite.glb",
+        "format": "GLB",
+        "bytes": 2641504,
+        "triangles": 108932,
+        "textures": 4
+      },
+      "animations": [],
+      "dimensionsCm": [
+        50,
+        55,
+        90
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Велюр",
+      "materialDetails": "Велюр карамельный, рамка спинки и ножки — тёмный орех, латунные колпачки",
+      "color": "Карамельный",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-CH-029",
+      "inStock": true,
+      "popularity": 81,
+      "addedAtEpochDay": 20429,
+      "isPopular": false,
+      "features": [
+        "Мягкое сиденье",
+        "Велюр"
+      ]
+    },
+    {
+      "id": "chair_05_perch",
+      "code": "Chair_05",
+      "name": "Стул «Perch»",
+      "type": "Полубарный стул с низкой спинкой",
+      "category": "CHAIRS",
+      "shortDescription": "Полубарный стул для кухонного острова",
+      "description": "Полубарный стул для кухонного острова: четыре разведённые дубовые ножки, латунная передняя перекладина-подножка (ей суждено красиво стираться), круглое кожаное сиденье с кантом и низкая гнутая спинка-обруч.",
+      "price": 19990,
+      "preview": "chair_05_perch/preview.jpg",
+      "model": {
+        "path": "chair_05_perch/model.glb",
+        "lite": null,
+        "format": "GLB",
+        "bytes": 703108,
+        "triangles": 19504,
+        "textures": 5
+      },
+      "animations": [],
+      "dimensionsCm": [
+        48,
+        48,
+        86
+      ],
+      "transformedDimensionsCm": null,
+      "transformedLabel": null,
+      "material": "Массив дерева",
+      "materialDetails": "Массив дуба, кожаное сиденье «коньяк», латунная подножка",
+      "color": "Дуб и коньяк",
+      "manufacturer": "Furniture Factory, Россия",
+      "article": "FF-CH-030",
+      "inStock": true,
+      "popularity": 75,
+      "addedAtEpochDay": 20430,
+      "isPopular": false,
+      "features": [
+        "Полубарная высота",
+        "Латунная подножка"
+      ]
+    }
+  ]
+}

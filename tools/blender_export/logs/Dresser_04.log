@@ -1,0 +1,332 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.234  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\DRESSERS\Dresser_04.blend"
+[export] animated: True moving parts: 46
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 110.9 s {'size': 2048, 'surface_m2': 15.37}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:27:29 | INFO: Starting glTF 2.0 export
+22:27:29 | INFO: Extracting primitive: Carcass_Back
+22:27:30 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Bottom
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Divider_01
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Divider_02
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Shelf_01
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Shelf_02
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Shelf_03
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Shelf_04
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Side_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Side_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Carcass_Top_Panel
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_1
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_2
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Panel_Insert
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Panel_Rail_B
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Panel_Rail_T
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Panel_Stile_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Panel_Stile_L_Knob_1
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_L_Panel_Stile_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_1
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_2
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Panel_Insert
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Panel_Rail_B
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Panel_Rail_T
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Panel_Stile_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Panel_Stile_L_Knob_1
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Door_R_Panel_Stile_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Box_Back
+22:27:30 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Box_Bottom
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Box_Front_Inner
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Box_Side_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Box_Side_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Front
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Front_Ring
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Front_Ring_Rose
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Runner_Slide_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Runner_Slide_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Box_Back
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Box_Bottom
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Box_Front_Inner
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Box_Side_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Box_Side_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Front
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Front_Ring
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Front_Ring_Rose
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Runner_Slide_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Runner_Slide_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Box_Back
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Box_Bottom
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Box_Front_Inner
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Box_Side_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Box_Side_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Front
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Front_Ring
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Front_Ring_Rose
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Runner_Slide_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Runner_Slide_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Runner_Fixed_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_01_Runner_Fixed_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Runner_Fixed_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_02_Runner_Fixed_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Runner_Fixed_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Drawer_03_Runner_Fixed_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_LB
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_LB_Brass_Foot
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_LB_Mount_Plate
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_LF
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_LF_Brass_Foot
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_LF_Mount_Plate
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_RB
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_RB_Brass_Foot
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_RB_Mount_Plate
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_RF
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_RF_Brass_Foot
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Leg_RF_Mount_Plate
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Stored_Vase_L
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Stored_Vase_R
+22:27:30 | INFO: Primitives created: 1
+22:27:30 | INFO: Extracting primitive: Top_Oak
+22:27:30 | INFO: Primitives created: 1
+22:27:31 | INFO: Finished glTF 2.0 export in 1.233100175857544 s
+
+[export] model.glb 5163808 bytes 23364 tris
+22:27:31 | INFO: Data are loaded, start creating Blender stuff
+22:27:31 | INFO: Blender create Mesh node Carcass_Back
+22:27:31 | INFO: Blender create Mesh node Carcass_Bottom
+22:27:31 | INFO: Blender create Mesh node Carcass_Divider_01
+22:27:31 | INFO: Blender create Mesh node Carcass_Divider_02
+22:27:31 | INFO: Blender create Mesh node Carcass_Shelf_01
+22:27:31 | INFO: Blender create Mesh node Carcass_Shelf_02
+22:27:31 | INFO: Blender create Mesh node Carcass_Shelf_03
+22:27:31 | INFO: Blender create Mesh node Carcass_Shelf_04
+22:27:31 | INFO: Blender create Mesh node Carcass_Side_L
+22:27:31 | INFO: Blender create Mesh node Carcass_Side_R
+22:27:31 | INFO: Blender create Mesh node Carcass_Top_Panel
+22:27:31 | INFO: Blender create Mesh node Door_L_Hinge_Knuckle_1
+22:27:31 | INFO: Blender create Mesh node Door_L_Hinge_Knuckle_2
+22:27:31 | INFO: Blender create Mesh node Door_L_Panel_Insert
+22:27:31 | INFO: Blender create Mesh node Door_L_Panel_Rail_B
+22:27:31 | INFO: Blender create Mesh node Door_L_Panel_Rail_T
+22:27:31 | INFO: Blender create Mesh node Door_L_Panel_Stile_L
+22:27:31 | INFO: Blender create Mesh node Door_L_Panel_Stile_L_Knob_1
+22:27:31 | INFO: Blender create Mesh node Door_L_Panel_Stile_R
+22:27:31 | INFO: Blender create Mesh node Door_R_Hinge_Knuckle_1
+22:27:31 | INFO: Blender create Mesh node Door_R_Hinge_Knuckle_2
+22:27:31 | INFO: Blender create Mesh node Door_R_Panel_Insert
+22:27:31 | INFO: Blender create Mesh node Door_R_Panel_Rail_B
+22:27:31 | INFO: Blender create Mesh node Door_R_Panel_Rail_T
+22:27:31 | INFO: Blender create Mesh node Door_R_Panel_Stile_L
+22:27:31 | INFO: Blender create Mesh node Door_R_Panel_Stile_L_Knob_1
+22:27:31 | INFO: Blender create Mesh node Door_R_Panel_Stile_R
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Box_Back
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Box_Bottom
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Box_Front_Inner
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Box_Side_L
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Box_Side_R
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Front
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Front_Ring
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Front_Ring_Rose
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Runner_Slide_L
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Runner_Slide_R
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Box_Back
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Box_Bottom
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Box_Front_Inner
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Box_Side_L
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Box_Side_R
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Front
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Front_Ring
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Front_Ring_Rose
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Runner_Slide_L
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Runner_Slide_R
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Box_Back
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Box_Bottom
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Box_Front_Inner
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Box_Side_L
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Box_Side_R
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Front
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Front_Ring
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Front_Ring_Rose
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Runner_Slide_L
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Runner_Slide_R
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Runner_Fixed_L
+22:27:31 | INFO: Blender create Mesh node Drawer_01_Runner_Fixed_R
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Runner_Fixed_L
+22:27:31 | INFO: Blender create Mesh node Drawer_02_Runner_Fixed_R
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Runner_Fixed_L
+22:27:31 | INFO: Blender create Mesh node Drawer_03_Runner_Fixed_R
+22:27:31 | INFO: Blender create Mesh node Leg_LB
+22:27:31 | INFO: Blender create Mesh node Leg_LB_Brass_Foot
+22:27:31 | INFO: Blender create Mesh node Leg_LB_Mount_Plate
+22:27:31 | INFO: Blender create Mesh node Leg_LF
+22:27:31 | INFO: Blender create Mesh node Leg_LF_Brass_Foot
+22:27:31 | INFO: Blender create Mesh node Leg_LF_Mount_Plate
+22:27:31 | INFO: Blender create Mesh node Leg_RB
+22:27:31 | INFO: Blender create Mesh node Leg_RB_Brass_Foot
+22:27:31 | INFO: Blender create Mesh node Leg_RB_Mount_Plate
+22:27:31 | INFO: Blender create Mesh node Leg_RF
+22:27:31 | INFO: Blender create Mesh node Leg_RF_Brass_Foot
+22:27:31 | INFO: Blender create Mesh node Leg_RF_Mount_Plate
+22:27:31 | INFO: Blender create Mesh node Stored_Vase_L
+22:27:31 | INFO: Blender create Mesh node Stored_Vase_R
+22:27:31 | INFO: Blender create Mesh node Top_Oak
+22:27:31 | INFO: glTF import finished in 0.17s
+[export] DONE Dresser_04 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

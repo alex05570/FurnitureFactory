@@ -1,0 +1,203 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.453  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\DRESSERS\Dresser_02.blend"
+[export] animated: True moving parts: 35
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 39.5 s {'size': 2048, 'surface_m2': 6.06}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:24:18 | INFO: Starting glTF 2.0 export
+22:24:18 | INFO: Extracting primitive: Carcass_Back
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Bottom
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Divider_01
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Divider_02
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Shelf_01
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Shelf_02
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Shelf_03
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Shelf_04
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Side_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Side_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Carcass_Top_Panel
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_1
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_L_Hinge_Knuckle_2
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_L_Panel
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_L_Panel_Knob_1
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_1
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_R_Hinge_Knuckle_2
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_R_Panel
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Door_R_Panel_Knob_1
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Box_Back
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Box_Bottom
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Box_Front_Inner
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Box_Side_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Box_Side_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Front
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Front_Knob_1
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Runner_Slide_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Runner_Slide_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Box_Back
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Box_Bottom
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Box_Front_Inner
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Box_Side_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Box_Side_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Front
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Front_Knob_1
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Runner_Slide_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Runner_Slide_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Box_Back
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Box_Bottom
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Box_Front_Inner
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Box_Side_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Box_Side_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Front
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Front_Knob_1
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Runner_Slide_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Runner_Slide_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Runner_Fixed_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_01_Runner_Fixed_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Runner_Fixed_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_02_Runner_Fixed_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Runner_Fixed_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Drawer_03_Runner_Fixed_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Plinth
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Stored_Linen_L
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Stored_Linen_R
+22:24:18 | INFO: Primitives created: 1
+22:24:18 | INFO: Extracting primitive: Top_Travertine
+22:24:19 | INFO: Primitives created: 1
+22:24:19 | INFO: Finished glTF 2.0 export in 1.4576644897460938 s
+
+[export] model.glb 1117256 bytes 28720 tris
+22:24:19 | INFO: Data are loaded, start creating Blender stuff
+22:24:19 | INFO: Blender create Mesh node Carcass_Back
+22:24:19 | INFO: Blender create Mesh node Carcass_Bottom
+22:24:19 | INFO: Blender create Mesh node Carcass_Divider_01
+22:24:19 | INFO: Blender create Mesh node Carcass_Divider_02
+22:24:19 | INFO: Blender create Mesh node Carcass_Shelf_01
+22:24:19 | INFO: Blender create Mesh node Carcass_Shelf_02
+22:24:19 | INFO: Blender create Mesh node Carcass_Shelf_03
+22:24:19 | INFO: Blender create Mesh node Carcass_Shelf_04
+22:24:19 | INFO: Blender create Mesh node Carcass_Side_L
+22:24:19 | INFO: Blender create Mesh node Carcass_Side_R
+22:24:19 | INFO: Blender create Mesh node Carcass_Top_Panel
+22:24:19 | INFO: Blender create Mesh node Door_L_Hinge_Knuckle_1
+22:24:19 | INFO: Blender create Mesh node Door_L_Hinge_Knuckle_2
+22:24:19 | INFO: Blender create Mesh node Door_L_Panel
+22:24:19 | INFO: Blender create Mesh node Door_L_Panel_Knob_1
+22:24:19 | INFO: Blender create Mesh node Door_R_Hinge_Knuckle_1
+22:24:19 | INFO: Blender create Mesh node Door_R_Hinge_Knuckle_2
+22:24:19 | INFO: Blender create Mesh node Door_R_Panel
+22:24:19 | INFO: Blender create Mesh node Door_R_Panel_Knob_1
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Box_Back
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Box_Bottom
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Box_Front_Inner
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Box_Side_L
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Box_Side_R
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Front
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Front_Knob_1
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Runner_Slide_L
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Runner_Slide_R
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Box_Back
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Box_Bottom
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Box_Front_Inner
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Box_Side_L
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Box_Side_R
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Front
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Front_Knob_1
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Runner_Slide_L
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Runner_Slide_R
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Box_Back
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Box_Bottom
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Box_Front_Inner
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Box_Side_L
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Box_Side_R
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Front
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Front_Knob_1
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Runner_Slide_L
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Runner_Slide_R
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Runner_Fixed_L
+22:24:19 | INFO: Blender create Mesh node Drawer_01_Runner_Fixed_R
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Runner_Fixed_L
+22:24:19 | INFO: Blender create Mesh node Drawer_02_Runner_Fixed_R
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Runner_Fixed_L
+22:24:19 | INFO: Blender create Mesh node Drawer_03_Runner_Fixed_R
+22:24:19 | INFO: Blender create Mesh node Plinth
+22:24:19 | INFO: Blender create Mesh node Stored_Linen_L
+22:24:19 | INFO: Blender create Mesh node Stored_Linen_R
+22:24:19 | INFO: Blender create Mesh node Top_Travertine
+22:24:19 | INFO: glTF import finished in 0.18s
+[export] DONE Dresser_02 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

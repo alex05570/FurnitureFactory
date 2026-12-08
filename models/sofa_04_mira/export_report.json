@@ -1,0 +1,165 @@
+{
+ "code": "Sofa_04",
+ "id": "sofa_04_mira",
+ "category": "SOFAS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\SOFAS\\Sofa_04.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 42,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Back_Hinge",
+   "CTRL_Seat_Pantograph"
+  ],
+  "moving_parts": [
+   "Back_Board",
+   "Back_Cushion_1",
+   "Back_Cushion_2",
+   "Seat_Cushion_1",
+   "Seat_Cushion_1_Welt_Bottom",
+   "Seat_Cushion_1_Welt_Top",
+   "Seat_Cushion_2",
+   "Seat_Cushion_2_Welt_Bottom",
+   "Seat_Cushion_2_Welt_Top",
+   "Seat_Cushion_3",
+   "Seat_Cushion_3_Welt_Bottom",
+   "Seat_Cushion_3_Welt_Top",
+   "Seat_Front_Rail",
+   "Seat_Leg_L",
+   "Seat_Leg_L_Felt",
+   "Seat_Leg_R",
+   "Seat_Leg_R_Felt",
+   "Seat_Platform",
+   "Seat_Pull_Loop_L",
+   "Seat_Pull_Loop_R"
+  ],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 8,
+ "mesh_objects": 39,
+ "bake": {
+  "materials": [
+   "Walnut_Dark_Z",
+   "Oak_Natural_Y",
+   "Linen_Cream",
+   "Oak_Natural_Z",
+   "Felt_Pad",
+   "Linen_Warm_Grey",
+   "Oak_Natural_X",
+   "Leather_Cognac"
+  ],
+  "procedural_materials": [
+   "Leather_Cognac",
+   "Linen_Cream",
+   "Linen_Warm_Grey",
+   "Oak_Natural_X",
+   "Oak_Natural_Y",
+   "Oak_Natural_Z",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 35,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 20.17
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 48.1,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 7364508,
+  "meshes": 39,
+  "nodes": 42,
+  "materials": 8,
+  "textures": 7,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "sofa_04_mira_basecolor"
+   }
+  ],
+  "triangles": 282524,
+  "animations": [
+   {
+    "name": "Раскладывание",
+    "duration_sec": 5,
+    "channels": 2
+   },
+   {
+    "name": "Складывание",
+    "duration_sec": 5.0,
+    "channels": 2
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "model_lite": {
+  "bytes": 2709212,
+  "meshes": 39,
+  "nodes": 42,
+  "materials": 8,
+  "textures": 7,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "sofa_04_mira_basecolor"
+   }
+  ],
+  "triangles": 79772,
+  "animations": [
+   {
+    "name": "Раскладывание",
+    "duration_sec": 5,
+    "channels": 2
+   },
+   {
+    "name": "Складывание",
+    "duration_sec": 5.0,
+    "channels": 2
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 39,
+  "materials": 8,
+  "materials_with_texture": 7,
+  "images": 1,
+  "actions": 2,
+  "dims_m": [
+   2.302,
+   0.969,
+   0.836
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 54.9,
+ "log": [
+  "animated: True moving parts: 20",
+  "bake done in 49.9 s {'size': 2048, 'surface_m2': 20.17}",
+  "model.glb 7364508 bytes 282524 tris",
+  "model_lite.glb 2709212 bytes 79772 tris"
+ ]
+}

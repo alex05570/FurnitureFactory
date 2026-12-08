@@ -1,0 +1,188 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.813  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\TABLES\Table_03.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 54.2 s {'size': 2048, 'surface_m2': 7.83}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:20:53 | INFO: Starting glTF 2.0 export
+22:20:53 | INFO: Extracting primitive: Back_Apron
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Cable_Grommet
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Carcass_Divider_01
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Desk_Drawer_1_Box_Back
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Desk_Drawer_1_Box_Bottom
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Desk_Drawer_1_Box_Front_Inner
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Desk_Drawer_1_Box_Side_L
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Desk_Drawer_1_Box_Side_R
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Desk_Drawer_1_Front
+22:20:53 | INFO: Primitives created: 1
+22:20:53 | INFO: Extracting primitive: Desk_Drawer_1_Front_Leather_Tab
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_1_Front_Tab_Rivet
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_1_Runner_Slide_L
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_1_Runner_Slide_L.001
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Box_Back
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Box_Bottom
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Box_Front_Inner
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Box_Side_L
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Box_Side_R
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Front
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Front_Leather_Tab
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Front_Tab_Rivet
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Runner_Slide_L
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Runner_Slide_R
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_1_Runner_Fixed_L
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_1_Runner_Fixed_R
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Runner_Fixed_L
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Drawer_2_Runner_Fixed_R
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Desk_Top
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Drawer_Unit_Back
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Drawer_Unit_Bottom
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Drawer_Unit_Side_L
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Drawer_Unit_Side_R
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Drawer_Unit_Top_Panel
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leather_Desk_Pad
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_LB
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_LB_Brass_Shoe
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_LF
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_LF_Brass_Shoe
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_RB
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_RB_Brass_Shoe
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_RF
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Leg_RF_Brass_Shoe
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Notebook_1
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Notebook_2
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Pen_Tray
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Side_Apron_L
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Extracting primitive: Side_Apron_R
+22:20:54 | INFO: Primitives created: 1
+22:20:54 | INFO: Finished glTF 2.0 export in 1.2683100700378418 s
+
+[export] model.glb 831344 bytes 9080 tris
+22:20:54 | INFO: Data are loaded, start creating Blender stuff
+22:20:54 | INFO: Blender create Mesh node Back_Apron
+22:20:54 | INFO: Blender create Mesh node Cable_Grommet
+22:20:54 | INFO: Blender create Mesh node Carcass_Divider_01
+22:20:54 | INFO: Blender create Mesh node Desk_Drawer_1_Box_Back
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Box_Bottom
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Box_Front_Inner
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Box_Side_L
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Box_Side_R
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Front
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Front_Leather_Tab
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Front_Tab_Rivet
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Runner_Slide_L
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Runner_Slide_L.001
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Box_Back
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Box_Bottom
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Box_Front_Inner
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Box_Side_L
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Box_Side_R
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Front
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Front_Leather_Tab
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Front_Tab_Rivet
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Runner_Slide_L
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Runner_Slide_R
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Runner_Fixed_L
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_1_Runner_Fixed_R
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Runner_Fixed_L
+22:20:55 | INFO: Blender create Mesh node Desk_Drawer_2_Runner_Fixed_R
+22:20:55 | INFO: Blender create Mesh node Desk_Top
+22:20:55 | INFO: Blender create Mesh node Drawer_Unit_Back
+22:20:55 | INFO: Blender create Mesh node Drawer_Unit_Bottom
+22:20:55 | INFO: Blender create Mesh node Drawer_Unit_Side_L
+22:20:55 | INFO: Blender create Mesh node Drawer_Unit_Side_R
+22:20:55 | INFO: Blender create Mesh node Drawer_Unit_Top_Panel
+22:20:55 | INFO: Blender create Mesh node Leather_Desk_Pad
+22:20:55 | INFO: Blender create Mesh node Leg_LB
+22:20:55 | INFO: Blender create Mesh node Leg_LB_Brass_Shoe
+22:20:55 | INFO: Blender create Mesh node Leg_LF
+22:20:55 | INFO: Blender create Mesh node Leg_LF_Brass_Shoe
+22:20:55 | INFO: Blender create Mesh node Leg_RB
+22:20:55 | INFO: Blender create Mesh node Leg_RB_Brass_Shoe
+22:20:55 | INFO: Blender create Mesh node Leg_RF
+22:20:55 | INFO: Blender create Mesh node Leg_RF_Brass_Shoe
+22:20:55 | INFO: Blender create Mesh node Notebook_1
+22:20:55 | INFO: Blender create Mesh node Notebook_2
+22:20:55 | INFO: Blender create Mesh node Pen_Tray
+22:20:55 | INFO: Blender create Mesh node Side_Apron_L
+22:20:55 | INFO: Blender create Mesh node Side_Apron_R
+22:20:55 | INFO: glTF import finished in 0.11s
+[export] DONE Table_03 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

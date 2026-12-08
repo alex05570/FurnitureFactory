@@ -1,0 +1,148 @@
+00:00.031  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.000  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\ARMCHAIRS\Armchair_03.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 36.6 s {'size': 2048, 'surface_m2': 4.28}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:16:20 | INFO: Starting glTF 2.0 export
+22:16:20 | INFO: Extracting primitive: Leg_LB
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_LB_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_LF
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_LF_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RB
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RB_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RF
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RF_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Lumbar_Pillow
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Seat_Box
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Seat_Cushion
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Seat_Cushion_Welt_Bottom
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Seat_Cushion_Welt_Top
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_01
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_02
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_03
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_04
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_05
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_06
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_07
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Tuft_Button_08
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Wing_Back_Shell
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Finished glTF 2.0 export in 0.7266364097595215 s
+
+[export] model.glb 3218224 bytes 127968 tris
+22:16:20 | INFO: Starting glTF 2.0 export
+22:16:20 | INFO: Extracting primitive: Leg_LB
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_LB_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_LF
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_LF_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RB
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RB_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RF
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Leg_RF_Cap
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Lumbar_Pillow
+22:16:20 | INFO: Primitives created: 1
+22:16:20 | INFO: Extracting primitive: Seat_Box
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Seat_Cushion
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Seat_Cushion_Welt_Bottom
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Seat_Cushion_Welt_Top
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_01
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_02
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_03
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_04
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_05
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_06
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_07
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Tuft_Button_08
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Extracting primitive: Wing_Back_Shell
+22:16:21 | INFO: Primitives created: 1
+22:16:21 | INFO: Finished glTF 2.0 export in 0.32787084579467773 s
+
+[export] model_lite.glb 1065236 bytes 35696 tris
+22:16:21 | INFO: Data are loaded, start creating Blender stuff
+22:16:21 | INFO: Blender create Mesh node Leg_LB
+22:16:21 | INFO: Blender create Mesh node Leg_LB_Cap
+22:16:21 | INFO: Blender create Mesh node Leg_LF
+22:16:21 | INFO: Blender create Mesh node Leg_LF_Cap
+22:16:21 | INFO: Blender create Mesh node Leg_RB
+22:16:21 | INFO: Blender create Mesh node Leg_RB_Cap
+22:16:21 | INFO: Blender create Mesh node Leg_RF
+22:16:21 | INFO: Blender create Mesh node Leg_RF_Cap
+22:16:21 | INFO: Blender create Mesh node Lumbar_Pillow
+22:16:21 | INFO: Blender create Mesh node Seat_Box
+22:16:21 | INFO: Blender create Mesh node Seat_Cushion
+22:16:21 | INFO: Blender create Mesh node Seat_Cushion_Welt_Bottom
+22:16:21 | INFO: Blender create Mesh node Seat_Cushion_Welt_Top
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_01
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_02
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_03
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_04
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_05
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_06
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_07
+22:16:21 | INFO: Blender create Mesh node Tuft_Button_08
+22:16:21 | INFO: Blender create Mesh node Wing_Back_Shell
+22:16:21 | INFO: glTF import finished in 0.31s
+[export] DONE Armchair_03 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,245 @@
+00:00.031  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:01.640  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\SOFAS\Sofa_02.blend"
+[export] animated: True moving parts: 21
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 28.9 s {'size': 2048, 'surface_m2': 23.56}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:11:30 | INFO: Starting glTF 2.0 export
+22:11:30 | INFO: Extracting primitive: Arm_Cap_L
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Arm_Cap_R
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Arm_L
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Arm_R
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Back_Cushion_1
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Back_Cushion_2
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Back_Cushion_3
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Back_Frame
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_1_Bracket
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_2_Bracket
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_3_Bracket
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_4_Bracket
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_1_Wheel
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_2_Wheel
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_3_Wheel
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Caster_4_Wheel
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_L1
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_L1_Pin
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_L2
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_L2_Pin
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_R1
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_R1_Pin
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_R2
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Lift_Lever_R2_Pin
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Rollout_Mattress
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Rollout_Platform
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Rollout_Chassis
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Rollout_Front_Panel
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Rollout_Pull_Rail
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Glide_L_B
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Glide_L_F
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Glide_R_B
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Glide_R_F
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Rear_Base
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Seat_Cushion_1
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Seat_Cushion_1_Welt_Bottom
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Seat_Cushion_1_Welt_Top
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Seat_Cushion_2
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Seat_Cushion_2_Welt_Bottom
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Seat_Cushion_2_Welt_Top
+22:11:30 | INFO: Primitives created: 1
+22:11:30 | INFO: Extracting primitive: Seat_Deck
+22:11:30 | INFO: Primitives created: 1
+22:11:31 | INFO: Finished glTF 2.0 export in 1.0358154773712158 s
+
+[export] model.glb 6564664 bytes 267152 tris
+22:11:31 | INFO: Starting glTF 2.0 export
+22:11:31 | INFO: Extracting primitive: Arm_Cap_L
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Arm_Cap_R
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Arm_L
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Arm_R
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Back_Cushion_1
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Back_Cushion_2
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Back_Cushion_3
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Back_Frame
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_1_Bracket
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_2_Bracket
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_3_Bracket
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_4_Bracket
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_1_Wheel
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_2_Wheel
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_3_Wheel
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Caster_4_Wheel
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_L1
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_L1_Pin
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_L2
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_L2_Pin
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_R1
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_R1_Pin
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_R2
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Lift_Lever_R2_Pin
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Rollout_Mattress
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Rollout_Platform
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Rollout_Chassis
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Rollout_Front_Panel
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Rollout_Pull_Rail
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Glide_L_B
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Glide_L_F
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Glide_R_B
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Glide_R_F
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Rear_Base
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Seat_Cushion_1
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Seat_Cushion_1_Welt_Bottom
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Seat_Cushion_1_Welt_Top
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Seat_Cushion_2
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Seat_Cushion_2_Welt_Bottom
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Seat_Cushion_2_Welt_Top
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Extracting primitive: Seat_Deck
+22:11:31 | INFO: Primitives created: 1
+22:11:31 | INFO: Finished glTF 2.0 export in 0.7083888053894043 s
+
+[export] model_lite.glb 2125524 bytes 74624 tris
+22:11:31 | INFO: Data are loaded, start creating Blender stuff
+22:11:31 | INFO: Blender create Mesh node Arm_Cap_L
+22:11:31 | INFO: Blender create Mesh node Arm_Cap_R
+22:11:31 | INFO: Blender create Mesh node Arm_L
+22:11:31 | INFO: Blender create Mesh node Arm_R
+22:11:32 | INFO: Blender create Mesh node Back_Cushion_1
+22:11:32 | INFO: Blender create Mesh node Back_Cushion_2
+22:11:32 | INFO: Blender create Mesh node Back_Cushion_3
+22:11:32 | INFO: Blender create Mesh node Back_Frame
+22:11:32 | INFO: Blender create Mesh node Caster_1_Bracket
+22:11:32 | INFO: Blender create Mesh node Caster_2_Bracket
+22:11:32 | INFO: Blender create Mesh node Caster_3_Bracket
+22:11:32 | INFO: Blender create Mesh node Caster_4_Bracket
+22:11:32 | INFO: Blender create Mesh node Caster_1_Wheel
+22:11:32 | INFO: Blender create Mesh node Caster_2_Wheel
+22:11:32 | INFO: Blender create Mesh node Caster_3_Wheel
+22:11:32 | INFO: Blender create Mesh node Caster_4_Wheel
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_L1
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_L1_Pin
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_L2
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_L2_Pin
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_R1
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_R1_Pin
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_R2
+22:11:32 | INFO: Blender create Mesh node Lift_Lever_R2_Pin
+22:11:32 | INFO: Blender create Mesh node Rollout_Mattress
+22:11:32 | INFO: Blender create Mesh node Rollout_Platform
+22:11:32 | INFO: Blender create Mesh node Rollout_Chassis
+22:11:32 | INFO: Blender create Mesh node Rollout_Front_Panel
+22:11:32 | INFO: Blender create Mesh node Rollout_Pull_Rail
+22:11:32 | INFO: Blender create Mesh node Glide_L_B
+22:11:32 | INFO: Blender create Mesh node Glide_L_F
+22:11:32 | INFO: Blender create Mesh node Glide_R_B
+22:11:32 | INFO: Blender create Mesh node Glide_R_F
+22:11:32 | INFO: Blender create Mesh node Rear_Base
+22:11:32 | INFO: Blender create Mesh node Seat_Cushion_1
+22:11:32 | INFO: Blender create Mesh node Seat_Cushion_1_Welt_Bottom
+22:11:32 | INFO: Blender create Mesh node Seat_Cushion_1_Welt_Top
+22:11:32 | INFO: Blender create Mesh node Seat_Cushion_2
+22:11:32 | INFO: Blender create Mesh node Seat_Cushion_2_Welt_Bottom
+22:11:32 | INFO: Blender create Mesh node Seat_Cushion_2_Welt_Top
+22:11:32 | INFO: Blender create Mesh node Seat_Deck
+22:11:32 | INFO: glTF import finished in 0.44s
+[export] DONE Sofa_02 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

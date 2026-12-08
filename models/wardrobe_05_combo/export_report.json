@@ -1,0 +1,207 @@
+{
+ "code": "Wardrobe_05",
+ "id": "wardrobe_05_combo",
+ "category": "WARDROBES",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\WARDROBES\\Wardrobe_05.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 138,
+ "frames": [
+  1,
+  180
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Door_1_Hinge",
+   "CTRL_Door_2_Hinge",
+   "CTRL_Door_3_Hinge",
+   "CTRL_Door_4_Hinge",
+   "CTRL_Inner_Drawer_01",
+   "CTRL_Inner_Drawer_02"
+  ],
+  "moving_parts": [
+   "Door_1_Hinge_Knuckle_1",
+   "Door_1_Hinge_Knuckle_2",
+   "Door_1_Hinge_Knuckle_3",
+   "Door_1_Panel",
+   "Door_1_Panel_Handle",
+   "Door_2_Hinge_Knuckle_1",
+   "Door_2_Hinge_Knuckle_2",
+   "Door_2_Hinge_Knuckle_3",
+   "Door_2_Panel_Insert",
+   "Door_2_Panel_Rail_B",
+   "Door_2_Panel_Rail_T",
+   "Door_2_Panel_Stile_L",
+   "Door_2_Panel_Stile_L_Handle",
+   "Door_2_Panel_Stile_R",
+   "Door_3_Hinge_Knuckle_1",
+   "Door_3_Hinge_Knuckle_2",
+   "Door_3_Hinge_Knuckle_3",
+   "Door_3_Panel_Insert",
+   "Door_3_Panel_Rail_B",
+   "Door_3_Panel_Rail_T",
+   "Door_3_Panel_Stile_L",
+   "Door_3_Panel_Stile_L_Handle",
+   "Door_3_Panel_Stile_R",
+   "Door_4_Hinge_Knuckle_1",
+   "Door_4_Hinge_Knuckle_2",
+   "Door_4_Hinge_Knuckle_3",
+   "Door_4_Panel",
+   "Door_4_Panel_Handle",
+   "Inner_Drawer_01_Box_Back",
+   "Inner_Drawer_01_Box_Bottom",
+   "Inner_Drawer_01_Box_Front_Inner",
+   "Inner_Drawer_01_Box_Side_L",
+   "Inner_Drawer_01_Box_Side_R",
+   "Inner_Drawer_01_Front",
+   "Inner_Drawer_01_Front_Grip_Profile",
+   "Inner_Drawer_01_Runner_Slide_L",
+   "Inner_Drawer_01_Runner_Slide_R",
+   "Inner_Drawer_02_Box_Back",
+   "Inner_Drawer_02_Box_Bottom",
+   "Inner_Drawer_02_Box_Front_Inner",
+   "Inner_Drawer_02_Box_Side_L",
+   "Inner_Drawer_02_Box_Side_R",
+   "Inner_Drawer_02_Front",
+   "Inner_Drawer_02_Front_Grip_Profile",
+   "Inner_Drawer_02_Runner_Slide_L",
+   "Inner_Drawer_02_Runner_Slide_R"
+  ],
+  "frames": [
+   1,
+   180
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 12,
+ "mesh_objects": 131,
+ "bake": {
+  "materials": [
+   "Walnut_Dark_Z",
+   "Brass_Brushed",
+   "Glass_Fluted",
+   "Lacquer_Cream",
+   "Oak_Natural_X",
+   "Walnut_Dark_X",
+   "Steel_Satin",
+   "Lacquer_Taupe",
+   "Lacquer_Milk",
+   "Lacquer_Graphite",
+   "Linen_Cream",
+   "Glass_Clear",
+   "Travertine",
+   "Textile_Terracotta",
+   "Textile_Charcoal",
+   "Linen_Milk",
+   "Textile_Ivory",
+   "Textile_Sage",
+   "Hanger_Beech",
+   "LED_Warm"
+  ],
+  "procedural_materials": [
+   "Hanger_Beech",
+   "Linen_Cream",
+   "Linen_Milk",
+   "Oak_Natural_X",
+   "Textile_Charcoal",
+   "Textile_Ivory",
+   "Textile_Sage",
+   "Textile_Terracotta",
+   "Travertine",
+   "Walnut_Dark_X",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 60,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 44.29
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 99.6,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 3420236,
+  "meshes": 131,
+  "nodes": 138,
+  "materials": 20,
+  "textures": 11,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "wardrobe_05_combo_basecolor"
+   }
+  ],
+  "triangles": 110156,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 6
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_transmission",
+   "KHR_materials_emissive_strength",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "model_lite": {
+  "bytes": 1901488,
+  "meshes": 131,
+  "nodes": 138,
+  "materials": 20,
+  "textures": 11,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "wardrobe_05_combo_basecolor"
+   }
+  ],
+  "triangles": 47476,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 6
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_transmission",
+   "KHR_materials_emissive_strength",
+   "KHR_materials_specular",
+   "KHR_materials_anisotropy",
+   "KHR_materials_sheen"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 131,
+  "materials": 20,
+  "materials_with_texture": 11,
+  "images": 1,
+  "actions": 1,
+  "dims_m": [
+   2.0,
+   0.633,
+   2.2
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 110.2,
+ "log": [
+  "animated: True moving parts: 46",
+  "bake done in 101.9 s {'size': 2048, 'surface_m2': 44.29}",
+  "model.glb 3420236 bytes 110156 tris",
+  "model_lite.glb 1901488 bytes 47476 tris"
+ ]
+}

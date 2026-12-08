@@ -1,0 +1,179 @@
+{
+ "code": "Dresser_05",
+ "id": "dresser_05_stack",
+ "category": "DRESSERS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\DRESSERS\\Dresser_05.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 111,
+ "frames": [
+  1,
+  180
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Drawer_01",
+   "CTRL_Drawer_02",
+   "CTRL_Drawer_03",
+   "CTRL_Drawer_04",
+   "CTRL_Drawer_05",
+   "CTRL_Drawer_06",
+   "CTRL_Drawer_07",
+   "CTRL_Drawer_08"
+  ],
+  "moving_parts": [
+   "Drawer_01_Box_Back",
+   "Drawer_01_Box_Bottom",
+   "Drawer_01_Box_Front_Inner",
+   "Drawer_01_Box_Side_L",
+   "Drawer_01_Box_Side_R",
+   "Drawer_01_Front",
+   "Drawer_01_Front_Handle",
+   "Drawer_01_Runner_Slide_L",
+   "Drawer_01_Runner_Slide_L.001",
+   "Drawer_02_Box_Back",
+   "Drawer_02_Box_Bottom",
+   "Drawer_02_Box_Front_Inner",
+   "Drawer_02_Box_Side_L",
+   "Drawer_02_Box_Side_R",
+   "Drawer_02_Front",
+   "Drawer_02_Front_Handle",
+   "Drawer_02_Runner_Slide_L",
+   "Drawer_02_Runner_Slide_L.001",
+   "Drawer_03_Box_Back",
+   "Drawer_03_Box_Bottom",
+   "Drawer_03_Box_Front_Inner",
+   "Drawer_03_Box_Side_L",
+   "Drawer_03_Box_Side_R",
+   "Drawer_03_Front",
+   "Drawer_03_Front_Handle",
+   "Drawer_03_Runner_Slide_L",
+   "Drawer_03_Runner_Slide_R",
+   "Drawer_04_Box_Back",
+   "Drawer_04_Box_Bottom",
+   "Drawer_04_Box_Front_Inner",
+   "Drawer_04_Box_Side_L",
+   "Drawer_04_Box_Side_R",
+   "Drawer_04_Front",
+   "Drawer_04_Front_Handle",
+   "Drawer_04_Runner_Slide_L",
+   "Drawer_04_Runner_Slide_R",
+   "Drawer_05_Box_Back",
+   "Drawer_05_Box_Bottom",
+   "Drawer_05_Box_Front_Inner",
+   "Drawer_05_Box_Side_L",
+   "Drawer_05_Box_Side_R",
+   "Drawer_05_Front",
+   "Drawer_05_Front_Handle",
+   "Drawer_05_Runner_Slide_L",
+   "Drawer_05_Runner_Slide_L.001",
+   "Drawer_06_Box_Back",
+   "Drawer_06_Box_Bottom",
+   "Drawer_06_Box_Front_Inner",
+   "Drawer_06_Box_Side_L",
+   "Drawer_06_Box_Side_R",
+   "Drawer_06_Front",
+   "Drawer_06_Front_Handle",
+   "Drawer_06_Runner_Slide_L",
+   "Drawer_06_Runner_Slide_L.001",
+   "Drawer_07_Box_Back",
+   "Drawer_07_Box_Bottom",
+   "Drawer_07_Box_Front_Inner",
+   "Drawer_07_Box_Side_L",
+   "Drawer_07_Box_Side_R",
+   "Drawer_07_Front",
+   "Drawer_07_Front_Handle",
+   "Drawer_07_Runner_Slide_L",
+   "Drawer_07_Runner_Slide_R",
+   "Drawer_08_Box_Back",
+   "Drawer_08_Box_Bottom",
+   "Drawer_08_Box_Front_Inner",
+   "Drawer_08_Box_Side_L",
+   "Drawer_08_Box_Side_R",
+   "Drawer_08_Front",
+   "Drawer_08_Front_Handle",
+   "Drawer_08_Runner_Slide_L",
+   "Drawer_08_Runner_Slide_R"
+  ],
+  "frames": [
+   1,
+   180
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 8,
+ "mesh_objects": 102,
+ "bake": {
+  "materials": [
+   "Walnut_Dark_Z",
+   "Oak_Natural_X",
+   "Lacquer_Cream",
+   "Brass_Brushed",
+   "Steel_Satin",
+   "Lacquer_Graphite",
+   "Walnut_Dark_X"
+  ],
+  "procedural_materials": [
+   "Oak_Natural_X",
+   "Walnut_Dark_X",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 53,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 23.38
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 66.6,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 1254016,
+  "meshes": 102,
+  "nodes": 111,
+  "materials": 7,
+  "textures": 3,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "dresser_05_stack_basecolor"
+   }
+  ],
+  "triangles": 21480,
+  "animations": [
+   {
+    "name": "Открыть и закрыть",
+    "duration_sec": 6,
+    "channels": 8
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 102,
+  "materials": 7,
+  "materials_with_texture": 3,
+  "images": 1,
+  "actions": 1,
+  "dims_m": [
+   1.8,
+   0.552,
+   0.75
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 72.3,
+ "log": [
+  "animated: True moving parts: 72",
+  "bake done in 69.3 s {'size': 2048, 'surface_m2': 23.38}",
+  "model.glb 1254016 bytes 21480 tris"
+ ]
+}

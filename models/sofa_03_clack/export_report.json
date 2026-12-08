@@ -1,0 +1,181 @@
+{
+ "code": "Sofa_03",
+ "id": "sofa_03_clack",
+ "category": "SOFAS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\SOFAS\\Sofa_03.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 58,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [
+   "CTRL_Back_Hinge",
+   "CTRL_Back_Leg_L",
+   "CTRL_Back_Leg_R",
+   "CTRL_Seat_Slide"
+  ],
+  "moving_parts": [
+   "Back_Fold_Leg_L",
+   "Back_Fold_Leg_L_Foot",
+   "Back_Fold_Leg_R",
+   "Back_Fold_Leg_R_Foot",
+   "Back_Mattress",
+   "Back_Mattress_Button_01",
+   "Back_Mattress_Button_02",
+   "Back_Mattress_Button_03",
+   "Back_Mattress_Button_04",
+   "Back_Mattress_Button_05",
+   "Back_Mattress_Button_06",
+   "Back_Mattress_Button_07",
+   "Back_Mattress_Button_08",
+   "Back_Mattress_Button_09",
+   "Back_Mattress_Button_10",
+   "Back_Mattress_Button_11",
+   "Bolster_L",
+   "Bolster_L_Button_B",
+   "Bolster_L_Button_F",
+   "Bolster_R",
+   "Bolster_R_Button_B",
+   "Bolster_R_Button_F",
+   "Seat_Mattress",
+   "Seat_Mattress_Button_01",
+   "Seat_Mattress_Button_02",
+   "Seat_Mattress_Button_03",
+   "Seat_Mattress_Button_04",
+   "Seat_Mattress_Button_05",
+   "Seat_Mattress_Button_06",
+   "Seat_Mattress_Button_07",
+   "Seat_Mattress_Button_08",
+   "Seat_Mattress_Button_09",
+   "Seat_Mattress_Button_10",
+   "Seat_Mattress_Button_11"
+  ],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": true,
+ "curves_converted": 0,
+ "mesh_objects": 53,
+ "bake": {
+  "materials": [
+   "Velour_Sand",
+   "Walnut_Dark_Z",
+   "Felt_Pad",
+   "Brass_Brushed",
+   "Walnut_Dark_X",
+   "Walnut_Dark_Y",
+   "Oak_Natural_X",
+   "Steel_Black_Matte"
+  ],
+  "procedural_materials": [
+   "Oak_Natural_X",
+   "Velour_Sand",
+   "Walnut_Dark_X",
+   "Walnut_Dark_Y",
+   "Walnut_Dark_Z"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 41,
+  "atlas": {
+   "size": 2048,
+   "surface_m2": 9.42
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 72.8,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 6655128,
+  "meshes": 53,
+  "nodes": 58,
+  "materials": 8,
+  "textures": 5,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "sofa_03_clack_basecolor"
+   }
+  ],
+  "triangles": 266564,
+  "animations": [
+   {
+    "name": "Раскладывание",
+    "duration_sec": 5,
+    "channels": 4
+   },
+   {
+    "name": "Складывание",
+    "duration_sec": 5.0,
+    "channels": 4
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "model_lite": {
+  "bytes": 2138860,
+  "meshes": 53,
+  "nodes": 58,
+  "materials": 8,
+  "textures": 5,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "sofa_03_clack_basecolor"
+   }
+  ],
+  "triangles": 72148,
+  "animations": [
+   {
+    "name": "Раскладывание",
+    "duration_sec": 5,
+    "channels": 4
+   },
+   {
+    "name": "Складывание",
+    "duration_sec": 5.0,
+    "channels": 4
+   }
+  ],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_specular",
+   "KHR_materials_sheen",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 53,
+  "materials": 8,
+  "materials_with_texture": 5,
+  "images": 1,
+  "actions": 2,
+  "dims_m": [
+   1.908,
+   0.843,
+   0.862
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 78.3,
+ "log": [
+  "animated: True moving parts: 34",
+  "bake done in 74.4 s {'size': 2048, 'surface_m2': 9.42}",
+  "model.glb 6655128 bytes 266564 tris",
+  "model_lite.glb 2138860 bytes 72148 tris"
+ ]
+}

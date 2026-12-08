@@ -1,0 +1,81 @@
+START 22:01:53 ['Dresser_04', 'Sofa_01']
+Dresser_04 started 22:01:53
+Dresser_04 finished rc=0 22:03:37
+Sofa_01 started 22:03:37
+Sofa_01 finished rc=0 22:04:09
+START 22:05:26 ['Dresser_04', 'VERIFY dresser_04_rattan sofa_01_lumen']
+Dresser_04 started 22:05:26
+Dresser_04 finished rc=0 22:05:43
+VERIFY finished rc=0 22:05:53
+START 22:07:32 ['Dresser_04', 'VERIFY dresser_04_rattan sofa_01_lumen']
+Dresser_04 started 22:07:32
+Dresser_04 finished rc=0 22:07:57
+VERIFY finished rc=0 22:08:02
+START 22:08:35 ['Dresser_04', 'VERIFY dresser_04_rattan']
+Dresser_04 started 22:08:35
+Dresser_04 finished rc=0 22:10:03
+VERIFY finished rc=0 22:10:08
+START 22:10:20 ['ALL', 'VERIFY']
+Sofa_01 started 22:10:20
+Sofa_01 finished rc=0 22:10:58
+Sofa_02 started 22:10:58
+Sofa_02 finished rc=0 22:11:32
+Sofa_03 started 22:11:32
+Sofa_03 finished rc=0 22:12:52
+Sofa_04 started 22:12:52
+Sofa_04 finished rc=0 22:13:50
+Sofa_05 started 22:13:50
+Sofa_05 finished rc=0 22:14:32
+Armchair_01 started 22:14:32
+Armchair_01 finished rc=0 22:15:06
+Armchair_02 started 22:15:06
+Armchair_02 finished rc=0 22:15:40
+Armchair_03 started 22:15:40
+Armchair_03 finished rc=0 22:16:21
+Armchair_04 started 22:16:21
+Armchair_04 finished rc=0 22:17:15
+Armchair_05 started 22:17:15
+Armchair_05 finished rc=0 22:17:54
+Table_01 started 22:17:54
+Table_01 finished rc=0 22:18:44
+Table_02 started 22:18:44
+Table_02 finished rc=0 22:19:55
+Table_03 started 22:19:55
+Table_03 finished rc=0 22:20:55
+Table_04 started 22:20:55
+Table_04 finished rc=0 22:21:29
+Table_05 started 22:21:29
+Table_05 finished rc=0 22:22:06
+Dresser_01 started 22:22:06
+Dresser_01 finished rc=0 22:23:35
+Dresser_02 started 22:23:35
+Dresser_02 finished rc=0 22:24:20
+Dresser_03 started 22:24:20
+Dresser_03 finished rc=0 22:25:36
+Dresser_04 started 22:25:36
+Dresser_04 finished rc=0 22:27:31
+Dresser_05 started 22:27:31
+Dresser_05 finished rc=0 22:28:46
+Wardrobe_01 started 22:28:46
+Wardrobe_01 finished rc=0 22:29:50
+Wardrobe_02 started 22:29:50
+Wardrobe_02 finished rc=0 22:30:57
+Wardrobe_03 started 22:30:57
+Wardrobe_03 finished rc=0 22:32:10
+Wardrobe_04 started 22:32:10
+Wardrobe_04 finished rc=0 22:33:34
+Wardrobe_05 started 22:33:34
+Wardrobe_05 finished rc=0 22:35:27
+Chair_01 started 22:35:27
+Chair_01 finished rc=0 22:35:41
+Chair_02 started 22:35:41
+Chair_02 finished rc=0 22:36:03
+Chair_03 started 22:36:03
+Chair_03 finished rc=0 22:36:11
+Chair_04 started 22:36:11
+Chair_04 finished rc=0 22:36:24
+Chair_05 started 22:36:24
+Chair_05 finished rc=0 22:36:49
+VERIFY finished rc=0 22:37:25
+START 22:39:37 ['VERIFY sofa_03_clack wardrobe_05_combo wardrobe_03_reflect']
+VERIFY finished rc=0 22:39:46

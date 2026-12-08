@@ -1,0 +1,172 @@
+00:00.031  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:01.875  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\ARMCHAIRS\Armchair_04.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 48.8 s {'size': 2048, 'surface_m2': 3.72}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:17:13 | INFO: Starting glTF 2.0 export
+22:17:13 | INFO: Extracting primitive: Arm_Board_L
+22:17:13 | INFO: Primitives created: 1
+22:17:13 | INFO: Extracting primitive: Arm_Board_R
+22:17:13 | INFO: Primitives created: 1
+22:17:13 | INFO: Extracting primitive: Back_Cushion
+22:17:13 | INFO: Primitives created: 1
+22:17:13 | INFO: Extracting primitive: Back_Cushion_Welt_Bottom
+22:17:13 | INFO: Primitives created: 1
+22:17:13 | INFO: Extracting primitive: Back_Cushion_Welt_Top
+22:17:13 | INFO: Primitives created: 1
+22:17:13 | INFO: Extracting primitive: Back_Rail
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Back_Stile_L
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Back_Stile_R
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Back_Strap_1
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Back_Strap_2
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Back_Strap_3
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Back_Top_Rail
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Front_Rail
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_LB
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_LB_Felt
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_LB_Tenon
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_LF
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_LF_Felt
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_LF_Tenon
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_RB
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_RB_Felt
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_RB_Tenon
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_RF
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_RF_Felt
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Leg_RF_Tenon
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Seat_Cushion
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Seat_Cushion_Welt_Bottom
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Seat_Cushion_Welt_Top
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Seat_Strap_1
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Seat_Strap_2
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Seat_Strap_3
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Seat_Strap_4
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Side_Rail_L
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Side_Rail_R
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_01
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_02
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_03
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_04
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_05
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_06
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_07
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Extracting primitive: Strap_Rivet_08
+22:17:14 | INFO: Primitives created: 1
+22:17:14 | INFO: Finished glTF 2.0 export in 1.1609241962432861 s
+
+[export] model.glb 2285556 bytes 75888 tris
+22:17:14 | INFO: Data are loaded, start creating Blender stuff
+22:17:14 | INFO: Blender create Mesh node Arm_Board_L
+22:17:14 | INFO: Blender create Mesh node Arm_Board_R
+22:17:14 | INFO: Blender create Mesh node Back_Cushion
+22:17:14 | INFO: Blender create Mesh node Back_Cushion_Welt_Bottom
+22:17:14 | INFO: Blender create Mesh node Back_Cushion_Welt_Top
+22:17:14 | INFO: Blender create Mesh node Back_Rail
+22:17:14 | INFO: Blender create Mesh node Back_Stile_L
+22:17:14 | INFO: Blender create Mesh node Back_Stile_R
+22:17:14 | INFO: Blender create Mesh node Back_Strap_1
+22:17:14 | INFO: Blender create Mesh node Back_Strap_2
+22:17:14 | INFO: Blender create Mesh node Back_Strap_3
+22:17:14 | INFO: Blender create Mesh node Back_Top_Rail
+22:17:14 | INFO: Blender create Mesh node Front_Rail
+22:17:14 | INFO: Blender create Mesh node Leg_LB
+22:17:14 | INFO: Blender create Mesh node Leg_LB_Felt
+22:17:14 | INFO: Blender create Mesh node Leg_LB_Tenon
+22:17:14 | INFO: Blender create Mesh node Leg_LF
+22:17:14 | INFO: Blender create Mesh node Leg_LF_Felt
+22:17:14 | INFO: Blender create Mesh node Leg_LF_Tenon
+22:17:14 | INFO: Blender create Mesh node Leg_RB
+22:17:14 | INFO: Blender create Mesh node Leg_RB_Felt
+22:17:14 | INFO: Blender create Mesh node Leg_RB_Tenon
+22:17:14 | INFO: Blender create Mesh node Leg_RF
+22:17:14 | INFO: Blender create Mesh node Leg_RF_Felt
+22:17:14 | INFO: Blender create Mesh node Leg_RF_Tenon
+22:17:14 | INFO: Blender create Mesh node Seat_Cushion
+22:17:15 | INFO: Blender create Mesh node Seat_Cushion_Welt_Bottom
+22:17:15 | INFO: Blender create Mesh node Seat_Cushion_Welt_Top
+22:17:15 | INFO: Blender create Mesh node Seat_Strap_1
+22:17:15 | INFO: Blender create Mesh node Seat_Strap_2
+22:17:15 | INFO: Blender create Mesh node Seat_Strap_3
+22:17:15 | INFO: Blender create Mesh node Seat_Strap_4
+22:17:15 | INFO: Blender create Mesh node Side_Rail_L
+22:17:15 | INFO: Blender create Mesh node Side_Rail_R
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_01
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_02
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_03
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_04
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_05
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_06
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_07
+22:17:15 | INFO: Blender create Mesh node Strap_Rivet_08
+22:17:15 | INFO: glTF import finished in 0.22s
+[export] DONE Armchair_04 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

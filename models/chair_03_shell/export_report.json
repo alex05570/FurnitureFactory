@@ -1,0 +1,87 @@
+{
+ "code": "Chair_03",
+ "id": "chair_03_shell",
+ "category": "CHAIRS",
+ "blender": "5.3.0",
+ "source_blend": "C:\\Users\\g1627\\Desktop\\Папка\\FurnitureFactory\\FurnitureFactory\\source_blend\\CHAIRS\\Chair_03.blend",
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "objects": 12,
+ "frames": [
+  1,
+  150
+ ],
+ "fps": 30,
+ "animation_check": {
+  "keyed_objects": [],
+  "moving_parts": [],
+  "frames": [
+   1,
+   150
+  ]
+ },
+ "has_animation": false,
+ "curves_converted": 4,
+ "mesh_objects": 11,
+ "bake": {
+  "materials": [
+   "Steel_Black_Matte",
+   "Brass_Brushed",
+   "Walnut_Dark_Y",
+   "Leather_Cognac"
+  ],
+  "procedural_materials": [
+   "Leather_Cognac",
+   "Walnut_Dark_Y"
+  ],
+  "alpha_materials": [],
+  "bake_objects": 2,
+  "atlas": {
+   "size": 1024,
+   "surface_m2": 0.51
+  },
+  "bake_device": "CPU",
+  "bake_color_sec": 4.5,
+  "bake_device_used": "CPU"
+ },
+ "model": {
+  "bytes": 1424440,
+  "meshes": 11,
+  "nodes": 12,
+  "materials": 4,
+  "textures": 2,
+  "images": [
+   {
+    "mimeType": "image/jpeg",
+    "name": "chair_03_shell_basecolor"
+   }
+  ],
+  "triangles": 57772,
+  "animations": [],
+  "extensionsUsed": [
+   "KHR_materials_clearcoat",
+   "KHR_materials_anisotropy"
+  ],
+  "extensionsRequired": []
+ },
+ "reimport": {
+  "mesh_objects": 11,
+  "materials": 4,
+  "materials_with_texture": 2,
+  "images": 1,
+  "actions": 0,
+  "dims_m": [
+   0.504,
+   0.503,
+   0.84
+  ],
+  "min_z": 0.0
+ },
+ "seconds": 6.1,
+ "log": [
+  "animated: False moving parts: 0",
+  "bake done in 4.9 s {'size': 1024, 'surface_m2': 0.51}",
+  "model.glb 1424440 bytes 57772 tris"
+ ]
+}

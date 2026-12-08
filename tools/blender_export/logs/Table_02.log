@@ -1,0 +1,170 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:03.032  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\TABLES\Table_02.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 65.2 s {'size': 2048, 'surface_m2': 3.61}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:19:53 | INFO: Starting glTF 2.0 export
+22:19:53 | INFO: Extracting primitive: Book_1
+22:19:53 | INFO: Primitives created: 1
+22:19:53 | INFO: Extracting primitive: Book_2
+22:19:53 | INFO: Primitives created: 1
+22:19:53 | INFO: Extracting primitive: Book_3
+22:19:53 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Bowl
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Brass_Band
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Candle_Holder
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Cap
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_01
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_02
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_03
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_04
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_05
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_06
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_07
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_08
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_09
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_10
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_11
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_12
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_13
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_14
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_15
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_16
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_17
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_18
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_19
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_20
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_21
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_22
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_23
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_24
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_25
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_26
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_27
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_28
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_29
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Drum_Flute_30
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Fluted_Drum
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Pebble_Top
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Extracting primitive: Plinth_Recessed
+22:19:54 | INFO: Primitives created: 1
+22:19:54 | INFO: Finished glTF 2.0 export in 1.0033841133117676 s
+
+[export] model.glb 786672 bytes 10776 tris
+22:19:54 | INFO: Data are loaded, start creating Blender stuff
+22:19:54 | INFO: Blender create Mesh node Book_1
+22:19:54 | INFO: Blender create Mesh node Book_2
+22:19:54 | INFO: Blender create Mesh node Book_3
+22:19:54 | INFO: Blender create Mesh node Bowl
+22:19:54 | INFO: Blender create Mesh node Brass_Band
+22:19:54 | INFO: Blender create Mesh node Candle_Holder
+22:19:54 | INFO: Blender create Mesh node Drum_Cap
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_01
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_02
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_03
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_04
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_05
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_06
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_07
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_08
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_09
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_10
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_11
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_12
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_13
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_14
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_15
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_16
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_17
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_18
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_19
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_20
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_21
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_22
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_23
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_24
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_25
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_26
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_27
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_28
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_29
+22:19:54 | INFO: Blender create Mesh node Drum_Flute_30
+22:19:54 | INFO: Blender create Mesh node Fluted_Drum
+22:19:54 | INFO: Blender create Mesh node Pebble_Top
+22:19:54 | INFO: Blender create Mesh node Plinth_Recessed
+22:19:55 | INFO: glTF import finished in 0.09s
+[export] DONE Table_02 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

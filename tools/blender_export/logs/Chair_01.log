@@ -1,0 +1,100 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.234  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\CHAIRS\Chair_01.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 10.0 s {'size': 1024, 'surface_m2': 1.28}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:35:40 | INFO: Starting glTF 2.0 export
+22:35:40 | INFO: Extracting primitive: Back_Apron
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Back_Post_L
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Back_Post_R
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Centre_Stretcher
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Crest_Rail
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Front_Apron
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_LB
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_LB_Felt
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_LF
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_LF_Felt
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_RB
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_RB_Felt
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_RF
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Leg_RF_Felt
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Seat_Pad
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Seat_Pad_Welt_Bottom
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Seat_Pad_Welt_Top
+22:35:40 | INFO: Primitives created: 1
+22:35:40 | INFO: Extracting primitive: Side_Apron_L
+22:35:40 | INFO: Primitives created: 1
+22:35:41 | INFO: Extracting primitive: Side_Apron_R
+22:35:41 | INFO: Primitives created: 1
+22:35:41 | INFO: Extracting primitive: Side_Stretcher_L
+22:35:41 | INFO: Primitives created: 1
+22:35:41 | INFO: Extracting primitive: Side_Stretcher_R
+22:35:41 | INFO: Primitives created: 1
+22:35:41 | INFO: Extracting primitive: Woven_Seat
+22:35:41 | INFO: Primitives created: 1
+22:35:41 | INFO: Finished glTF 2.0 export in 0.4795229434967041 s
+
+[export] model.glb 940132 bytes 31104 tris
+22:35:41 | INFO: Data are loaded, start creating Blender stuff
+22:35:41 | INFO: Blender create Mesh node Back_Apron
+22:35:41 | INFO: Blender create Mesh node Back_Post_L
+22:35:41 | INFO: Blender create Mesh node Back_Post_R
+22:35:41 | INFO: Blender create Mesh node Centre_Stretcher
+22:35:41 | INFO: Blender create Mesh node Crest_Rail
+22:35:41 | INFO: Blender create Mesh node Front_Apron
+22:35:41 | INFO: Blender create Mesh node Leg_LB
+22:35:41 | INFO: Blender create Mesh node Leg_LB_Felt
+22:35:41 | INFO: Blender create Mesh node Leg_LF
+22:35:41 | INFO: Blender create Mesh node Leg_LF_Felt
+22:35:41 | INFO: Blender create Mesh node Leg_RB
+22:35:41 | INFO: Blender create Mesh node Leg_RB_Felt
+22:35:41 | INFO: Blender create Mesh node Leg_RF
+22:35:41 | INFO: Blender create Mesh node Leg_RF_Felt
+22:35:41 | INFO: Blender create Mesh node Seat_Pad
+22:35:41 | INFO: Blender create Mesh node Seat_Pad_Welt_Bottom
+22:35:41 | INFO: Blender create Mesh node Seat_Pad_Welt_Top
+22:35:41 | INFO: Blender create Mesh node Side_Apron_L
+22:35:41 | INFO: Blender create Mesh node Side_Apron_R
+22:35:41 | INFO: Blender create Mesh node Side_Stretcher_L
+22:35:41 | INFO: Blender create Mesh node Side_Stretcher_R
+22:35:41 | INFO: Blender create Mesh node Woven_Seat
+22:35:41 | INFO: glTF import finished in 0.10s
+[export] DONE Chair_01 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

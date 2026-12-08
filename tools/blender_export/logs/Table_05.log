@@ -1,0 +1,115 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.532  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\TABLES\Table_05.blend"
+[export] animated: True moving parts: 16
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 31.8 s {'size': 2048, 'surface_m2': 6.05}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:22:05 | INFO: Starting glTF 2.0 export
+22:22:05 | INFO: Extracting primitive: Arm_Mount_L
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Arm_Mount_R
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Body_Back
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Body_Bottom
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Body_Front
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Body_Side_L
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Body_Side_R
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_L1
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_L1_Pin
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_L2
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_L2_Pin
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_R1
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_R1_Pin
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_R2
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_R2_Pin
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Finger_Pull_L
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Finger_Pull_R
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_L1_Top_Bracket
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_L2_Top_Bracket
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_R1_Top_Bracket
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Arm_R2_Top_Bracket
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Lift_Top
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Top_Bowl
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Magazine_1
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Magazine_2
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Magazine_3
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Magazine_4
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Plinth
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Storage_Divider
+22:22:05 | INFO: Primitives created: 1
+22:22:05 | INFO: Extracting primitive: Throw_Blanket
+22:22:06 | INFO: Primitives created: 1
+22:22:06 | INFO: Finished glTF 2.0 export in 1.275564193725586 s
+
+[export] model.glb 1081940 bytes 23280 tris
+22:22:06 | INFO: Data are loaded, start creating Blender stuff
+22:22:06 | INFO: Blender create Mesh node Arm_Mount_L
+22:22:06 | INFO: Blender create Mesh node Arm_Mount_R
+22:22:06 | INFO: Blender create Mesh node Body_Back
+22:22:06 | INFO: Blender create Mesh node Body_Bottom
+22:22:06 | INFO: Blender create Mesh node Body_Front
+22:22:06 | INFO: Blender create Mesh node Body_Side_L
+22:22:06 | INFO: Blender create Mesh node Body_Side_R
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_L1
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_L1_Pin
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_L2
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_L2_Pin
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_R1
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_R1_Pin
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_R2
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_R2_Pin
+22:22:06 | INFO: Blender create Mesh node Finger_Pull_L
+22:22:06 | INFO: Blender create Mesh node Finger_Pull_R
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_L1_Top_Bracket
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_L2_Top_Bracket
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_R1_Top_Bracket
+22:22:06 | INFO: Blender create Mesh node Lift_Arm_R2_Top_Bracket
+22:22:06 | INFO: Blender create Mesh node Lift_Top
+22:22:06 | INFO: Blender create Mesh node Top_Bowl
+22:22:06 | INFO: Blender create Mesh node Magazine_1
+22:22:06 | INFO: Blender create Mesh node Magazine_2
+22:22:06 | INFO: Blender create Mesh node Magazine_3
+22:22:06 | INFO: Blender create Mesh node Magazine_4
+22:22:06 | INFO: Blender create Mesh node Plinth
+22:22:06 | INFO: Blender create Mesh node Storage_Divider
+22:22:06 | INFO: Blender create Mesh node Throw_Blanket
+22:22:06 | INFO: glTF import finished in 0.11s
+[export] DONE Table_05 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

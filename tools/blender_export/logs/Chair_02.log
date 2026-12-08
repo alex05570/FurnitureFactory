@@ -1,0 +1,55 @@
+00:00.047  color_management | Using config from OCIO: "C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\colormanagement\config.ocio"
+00:02.297  blend            | Read blend: "C:\Users\g1627\Desktop\Папка\FurnitureFactory\FurnitureFactory\source_blend\CHAIRS\Chair_02.blend"
+[export] animated: False moving parts: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[export] bake done in 17.6 s {'size': 1024, 'surface_m2': 1.19}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+22:36:02 | INFO: Starting glTF 2.0 export
+22:36:02 | INFO: Extracting primitive: Back_Leather_Badge
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Back_Pad
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Cantilever_Frame
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Glide_BL
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Glide_BR
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Glide_FL
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Glide_FR
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Seat_Board
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Seat_Cushion
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Seat_Cushion_Welt_Bottom
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Extracting primitive: Seat_Cushion_Welt_Top
+22:36:02 | INFO: Primitives created: 1
+22:36:02 | INFO: Finished glTF 2.0 export in 0.29289817810058594 s
+
+[export] model.glb 1597560 bytes 60904 tris
+22:36:02 | INFO: Data are loaded, start creating Blender stuff
+22:36:02 | INFO: Blender create Mesh node Back_Leather_Badge
+22:36:02 | INFO: Blender create Mesh node Back_Pad
+22:36:03 | INFO: Blender create Mesh node Cantilever_Frame
+22:36:03 | INFO: Blender create Mesh node Glide_BL
+22:36:03 | INFO: Blender create Mesh node Glide_BR
+22:36:03 | INFO: Blender create Mesh node Glide_FL
+22:36:03 | INFO: Blender create Mesh node Glide_FR
+22:36:03 | INFO: Blender create Mesh node Seat_Board
+22:36:03 | INFO: Blender create Mesh node Seat_Cushion
+22:36:03 | INFO: Blender create Mesh node Seat_Cushion_Welt_Bottom
+22:36:03 | INFO: Blender create Mesh node Seat_Cushion_Welt_Top
+22:36:03 | INFO: glTF import finished in 0.11s
+[export] DONE Chair_02 ok
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
